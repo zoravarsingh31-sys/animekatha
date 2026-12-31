@@ -7,6 +7,38 @@
 
 ---
 
+## Log Entry #004 — 2026-12-31
+
+- **Date:** 2026-12-31
+- **Published Post Title:** One Piece Filler List 2027: Kaunse 94 Episodes Skip Karein?
+- **Category:** Watch Orders
+- **File Path:** `posts/one-piece-filler-list-fast-watch-guide.html`
+- **Live Link:** https://zoravarsingh31-sys.github.io/animekatha/posts/one-piece-filler-list-fast-watch-guide.html
+- **Target Keywords:** `One Piece filler list`, `One Piece skip episodes guide`, `One Piece G-8 arc`, `THE ONE PIECE Netflix 2027`, `One Piece Film God Valley`, `Crunchyroll India`
+- **Media Added:**
+  - **Hero Banner:** `https://images.unsplash.com/photo-1563863251222-11d3e3bd3b62?fm=jpg&q=80&w=1600&auto=format&fit=crop` (HTTP 200 + SVG fallback)
+  - **YouTube 16:9 Embed:** `https://www.youtube.com/embed/Dh8wBxUv3Is` (*THE ONE PIECE | Official Trailer | Netflix*)
+  - **Merch Visuals:** `assets/merch/onepiece-tshirt.svg`, `onepiece-figure.svg`, `onepiece-poster.svg` + click-tracking
+- **Status:** Live on GitHub Pages | Sitemap & RSS Updated
+
+---
+
+## Log Entry #003 — 2026-12-31
+
+- **Date:** 2026-12-31
+- **Published Post Title:** Upcoming Anime 2027: Hindi & English Dub Dates, Trailers & Backstory
+- **Category:** News
+- **File Path:** `posts/upcoming-anime-2027-india-hindi-english.html`
+- **Live Link:** https://zoravarsingh31-sys.github.io/animekatha/posts/upcoming-anime-2027-india-hindi-english.html
+- **Target Keywords:** `upcoming anime 2027 India`, `Winter 2027 anime Hindi dub`, `Crunchyroll India 2027 lineup`, `Kagurabachi release date`, `Sakamoto Days Season 2`, `Mashle Season 3 Hindi`, `Sekiro No Defeat`, `Jujutsu Kaisen Season 4`
+- **Media Added:**
+  - **Hero Banner:** `https://images.unsplash.com/photo-1563089145-599997674d42?fm=jpg&q=80&w=1600&auto=format&fit=crop` (HTTP 200 + SVG fallback)
+  - **YouTube 16:9 Embed:** `https://www.youtube.com/embed/5WdmNQdY9cI` (*2027 Winter Anime Season Lineup | Crunchyroll India*)
+  - **Merch Visuals:** `assets/merch/upcoming-tshirt.svg`, `upcoming-figure.svg`, `upcoming-poster.svg` + click-tracking
+- **Status:** Live on GitHub Pages (Featured Hero Spotlight) | Sitemap & RSS Updated
+
+---
+
 ## Log Entry #002 — 2026-12-31
 
 - **Date:** 2026-12-31

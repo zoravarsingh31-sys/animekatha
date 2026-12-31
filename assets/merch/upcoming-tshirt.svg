@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-label="2027 Dark Katana Anime Oversized T-Shirt">
+  <defs>
+    <radialGradient id="u-bg" cx="50%" cy="42%" r="72%">
+      <stop offset="0%" stop-color="#2c0b18"/><stop offset="55%" stop-color="#100d1c"/><stop offset="100%" stop-color="#06060b"/>
+    </radialGradient>
+    <linearGradient id="u-tee" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#201d28"/><stop offset="100%" stop-color="#0d0d14"/>
+    </linearGradient>
+    <linearGradient id="u-red" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ff2e55"/><stop offset="100%" stop-color="#a855f7"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="540" fill="url(#u-bg)"/>
+  <path d="M390 62 Q480 108 570 62 L642 92 L746 184 L670 256 L618 206 L618 468 Q480 482 342 468 L342 206 L290 256 L214 184 L318 92 Z" fill="url(#u-tee)" stroke="rgba(255,255,255,0.14)" stroke-width="2.5"/>
+  <path d="M390 62 Q480 116 570 62 Q480 92 390 62 Z" fill="#08080e" stroke="#ff2e55" stroke-width="1.6" opacity="0.7"/>
+  <!-- Katana + Koi/Wave emblem -->
+  <g transform="translate(480,260)">
+    <circle r="70" fill="none" stroke="url(#u-red)" stroke-width="3" opacity="0.75"/>
+    <path d="M-85 52 L82 -52 L88 -42 L-72 62 Z" fill="#f8fafc"/>
+    <rect x="-56" y="24" width="10" height="28" rx="3" transform="rotate(-32 -51 38)" fill="#ff2e55"/>
+    <circle cx="38" cy="24" r="14" fill="none" stroke="#ff2e55" stroke-width="2.4"/>
+    <circle cx="-32" cy="-28" r="7" fill="#a855f7"/>
+  </g>
+  <text x="480" y="514" text-anchor="middle" font-family="system-ui,sans-serif" font-size="14" font-weight="700" letter-spacing="4" fill="rgba(244,245,250,0.45)">2027 STREETWEAR ANIME TEE</text>
+</svg>

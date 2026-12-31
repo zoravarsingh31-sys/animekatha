@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-label="2027 Framed Anime Calendar Wall Poster">
+  <defs>
+    <linearGradient id="up-wall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#14131c"/><stop offset="100%" stop-color="#07070d"/>
+    </linearGradient>
+    <linearGradient id="up-art" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ff2e55"/><stop offset="52%" stop-color="#3b0764"/><stop offset="100%" stop-color="#0b0b14"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="540" fill="url(#up-wall)"/>
+  <rect x="0" y="458" width="960" height="82" fill="#0c0c12"/>
+  <rect x="120" y="454" width="720" height="4" fill="#ff2e55" opacity="0.7"/>
+  <rect x="328" y="38" width="304" height="384" rx="4" fill="#09090f" stroke="#2c2a3a" stroke-width="4"/>
+  <rect x="344" y="54" width="272" height="352" fill="url(#up-art)"/>
+  <circle cx="480" cy="182" r="78" fill="#fbbf24" opacity="0.22"/>
+  <text x="480" y="210" text-anchor="middle" font-family="system-ui,sans-serif" font-size="68" font-weight="900" letter-spacing="-2" fill="#ffffff" opacity="0.95">2027</text>
+  <line x1="392" y1="240" x2="568" y2="240" stroke="#ffffff" stroke-width="2" opacity="0.6"/>
+  <text x="480" y="274" text-anchor="middle" font-family="system-ui,sans-serif" font-size="16" font-weight="700" letter-spacing="5" fill="#fecdd3">ANIME DROP</text>
+  <text x="480" y="378" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" font-weight="700" letter-spacing="4" fill="rgba(255,255,255,0.75)">HINDI &amp; ENGLISH</text>
+  <text x="480" y="508" text-anchor="middle" font-family="system-ui,sans-serif" font-size="14" font-weight="700" letter-spacing="4" fill="rgba(244,245,250,0.45)">FRAMED ANIME WALL POSTER</text>
+</svg>
