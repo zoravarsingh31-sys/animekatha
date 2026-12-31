@@ -43,6 +43,15 @@ Every single blog post inside `posts/` **MUST** automatically include:
 
 ---
 
+
+### 4K Wallpapers, Edit Clips & Exact Product Photo Policy (AdSense-Safe)
+- **NEVER scrape or hotlink Pinterest (`pinimg.com`)**, fan-edits, or copyrighted anime key-art/stills directly — Pinterest blocks hotlinks and copyrighted/scraped media causes Google AdSense rejections.
+- **4K Wallpapers (`wallpapers.html`):** Always publish **original vector/AI-generated anime-aesthetic artwork** exported client-side at crisp **3840×2160 (4K PNG)**, paired with **"Save to Pinterest"** buttons so fans drive FREE viral traffic *from* Pinterest *to* AnimeKatha.
+- **Anime Edit Clips (`wallpapers.html` & posts):** Embed **official licensed YouTube PVs, trailers, and teasers** (`Crunchyroll`, `Netflix Anime`, `TOHO animation`, `Muse Asia`, `Ani-One`).
+- **Exact Merch Product Photos:** Never manually copy/re-host Amazon/Flipkart product images (violates Amazon Associates TOS). Once Amazon Associates India is approved, use official **SiteStripe / PA-API** widgets to display exact live product photos legally.
+
+---
+
 ## 4. Mandatory SEO & Monetization Checklist
 Every blog post MUST include all of the following:
 - [ ] Unique `<title>` (55–65 chars) with primary keyword + `| AnimeKatha`
