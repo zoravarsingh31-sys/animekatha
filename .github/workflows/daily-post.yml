@@ -96,6 +96,20 @@ jobs:
           } >> "$GITHUB_STEP_SUMMARY"
 
       # ------------------------------------------------------------------
+      # Optional: Auto-publish new posts to Blogger.com via API v3
+      # Add these 4 GitHub Repo -> Settings -> Secrets to enable:
+      #   BLOGGER_BLOG_ID, BLOGGER_CLIENT_ID, BLOGGER_CLIENT_SECRET, BLOGGER_REFRESH_TOKEN
+      # ------------------------------------------------------------------
+      - name: Auto-publish new posts to Blogger.com (optional)
+        if: env.BLOGGER_BLOG_ID != '' && env.BLOGGER_REFRESH_TOKEN != ''
+        env:
+          BLOGGER_BLOG_ID: ${{ secrets.BLOGGER_BLOG_ID }}
+          BLOGGER_CLIENT_ID: ${{ secrets.BLOGGER_CLIENT_ID }}
+          BLOGGER_CLIENT_SECRET: ${{ secrets.BLOGGER_CLIENT_SECRET }}
+          BLOGGER_REFRESH_TOKEN: ${{ secrets.BLOGGER_REFRESH_TOKEN }}
+        run: python3 blogger/publish_to_blogger.py
+
+      # ------------------------------------------------------------------
       # Optional: Trigger Netlify Deploy Hook
       # Add NETLIFY_BUILD_HOOK_URL in GitHub Repo -> Settings -> Secrets
       # ------------------------------------------------------------------
