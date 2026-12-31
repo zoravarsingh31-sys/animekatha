@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-label="Sorcerer Collectible Anime Action Figure">
+  <defs>
+    <radialGradient id="fbg" cx="50%" cy="42%" r="68%">
+      <stop offset="0%" stop-color="#2b0f47"/>
+      <stop offset="50%" stop-color="#13091f"/>
+      <stop offset="100%" stop-color="#06060b"/>
+    </radialGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#c084fc"/>
+      <stop offset="50%" stop-color="#a855f7"/>
+      <stop offset="100%" stop-color="#ff2e55"/>
+    </linearGradient>
+    <linearGradient id="baseTop" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1e1b2d"/>
+      <stop offset="50%" stop-color="#31294a"/>
+      <stop offset="100%" stop-color="#1a1728"/>
+    </linearGradient>
+    <filter id="fglow" x="-35%" y="-35%" width="170%" height="170%">
+      <feGaussianBlur stdDeviation="10" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="960" height="540" fill="url(#fbg)"/>
+  <!-- Shelf horizon -->
+  <rect x="0" y="425" width="960" height="115" fill="#090910"/>
+  <line x1="0" y1="425" x2="960" y2="425" stroke="url(#accent)" stroke-width="2" opacity="0.45"/>
+  <!-- Ambient energy rings behind figure -->
+  <ellipse cx="480" cy="245" rx="185" ry="185" fill="none" stroke="#a855f7" stroke-width="2" opacity="0.22"/>
+  <path d="M295 305 Q320 120 510 102 Q665 88 645 268 Q628 380 455 372" fill="none" stroke="url(#accent)" stroke-width="4" opacity="0.7" filter="url(#fglow)"/>
+  <path d="M350 365 Q410 155 595 152 Q688 152 622 285" fill="none" stroke="#ff2e55" stroke-width="2.5" opacity="0.65" filter="url(#fglow)"/>
+  <!-- Display pedestal -->
+  <ellipse cx="480" cy="442" rx="170" ry="26" fill="#040408"/>
+  <path d="M322 414 L638 414 L638 432 Q480 462 322 432 Z" fill="#13111f" stroke="rgba(255,255,255,0.14)" stroke-width="1.5"/>
+  <ellipse cx="480" cy="414" rx="158" ry="22" fill="url(#baseTop)" stroke="url(#accent)" stroke-width="2" opacity="0.9"/>
+  <!-- Stylized sorcerer silhouette figure -->
+  <g transform="translate(480, 95)">
+    <!-- Coat tail / legs -->
+    <path d="M-46 210 L-76 318 L-28 318 L-6 232 L18 318 L66 318 L34 210 Z" fill="#0e0e18" stroke="rgba(255,255,255,0.14)" stroke-width="1.8"/>
+    <!-- High-collar dark uniform torso -->
+    <path d="M-54 102 L-22 86 L22 86 L56 104 L76 178 L42 190 L38 228 L-40 228 L-44 188 L-74 174 Z" fill="#121222" stroke="rgba(168,85,247,0.45)" stroke-width="2"/>
+    <!-- Crimson scarf / belt accent -->
+    <path d="M-36 168 L36 168 L32 178 L-32 178 Z" fill="#ff2e55" opacity="0.85"/>
+    <!-- Head & blindfold -->
+    <ellipse cx="0" cy="60" rx="28" ry="30" fill="#e2e8f0"/>
+    <rect x="-28" y="47" width="56" height="19" rx="4" fill="#09090f"/>
+    <!-- Spiky silver hair -->
+    <path d="M-32 52 L-48 26 L-22 36 L-18 2 L0 26 L16 0 L24 30 L50 18 L34 46 L48 56 L26 52 L-26 52 Z" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/>
+    <!-- Raised glowing hand sphere -->
+    <circle cx="88" cy="118" r="22" fill="url(#accent)" opacity="0.9" filter="url(#fglow)"/>
+    <circle cx="88" cy="118" r="10" fill="#ffffff"/>
+    <path d="M48 112 L84 118" stroke="#18182a" stroke-width="14" stroke-linecap="round"/>
+  </g>
+  <!-- Energy sparks -->
+  <circle cx="330" cy="175" r="4" fill="#c084fc" filter="url(#fglow)"/>
+  <circle cx="645" cy="140" r="3.5" fill="#ff2e55" filter="url(#fglow)"/>
+  <circle cx="615" cy="340" r="3" fill="#ffffff"/>
+  <text x="480" y="508" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="700" letter-spacing="4" fill="rgba(244,245,250,0.45)">COLLECTIBLE ANIME FIGURE EDITION</text>
+</svg>

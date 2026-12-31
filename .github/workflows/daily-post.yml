@@ -68,6 +68,8 @@ jobs:
                   errors.append(f"{post}: Missing AdSense ad placeholder slot")
               if 'rel="nofollow sponsored' not in html:
                   errors.append(f"{post}: Missing affiliate rel=\"nofollow sponsored\" links")
+              if "merch-thumb" not in html or "data-merch-item=" not in html:
+                  errors.append(f"{post}: Missing merch product photo (.merch-thumb) or click-tracking attribute (data-merch-item)")
 
           if errors:
               print("VALIDATION FAILED:")

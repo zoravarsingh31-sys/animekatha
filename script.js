@@ -1,6 +1,73 @@
-/* AnimeKatha — Lightweight Zero-Dependency Interactions */
+/* AnimeKatha — Lightweight Zero-Dependency Interactions & Affiliate Tracking */
 (function () {
   'use strict';
+
+  /* --------------------------------------------------------------------------
+     0. CENTRAL AFFILIATE & EARNINGS TRACKING CONFIG
+     Paste your real tracking IDs here ONCE — script.js automatically attaches
+     them to every Amazon IN & Flipkart affiliate link across ALL blog posts!
+     Guide: see TRACKING_GUIDE.md
+     -------------------------------------------------------------------------- */
+  const AFFILIATE_CONFIG = {
+    AMAZON_IN_TAG: '',       // e.g. 'animekatha-21'  (Amazon Associates India)
+    FLIPKART_AFFID: '',      // e.g. 'animekath'      (Flipkart Affiliate ID)
+    GA4_MEASUREMENT_ID: ''   // e.g. 'G-XXXXXXXXXX'   (Google Analytics 4)
+  };
+
+  // Load GA4 automatically only after user sets a real Measurement ID
+  if (AFFILIATE_CONFIG.GA4_MEASUREMENT_ID) {
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function () { window.dataLayer.push(arguments); };
+    const gaScript = document.createElement('script');
+    gaScript.async = true;
+    gaScript.src = 'https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(AFFILIATE_CONFIG.GA4_MEASUREMENT_ID);
+    document.head.appendChild(gaScript);
+    window.gtag('js', new Date());
+    window.gtag('config', AFFILIATE_CONFIG.GA4_MEASUREMENT_ID);
+  }
+
+  // Auto-inject affiliate IDs & attach click tracking on all sponsored merch links
+  const CLICK_LOG_KEY = 'animekatha_affiliate_clicks';
+  document.querySelectorAll('a[rel*="sponsored"]').forEach(function (link) {
+    try {
+      const parsed = new URL(link.href);
+      const host = parsed.hostname.toLowerCase();
+      if (host.includes('amazon.in') && AFFILIATE_CONFIG.AMAZON_IN_TAG && !parsed.searchParams.has('tag')) {
+        parsed.searchParams.set('tag', AFFILIATE_CONFIG.AMAZON_IN_TAG);
+        link.href = parsed.toString();
+      } else if (host.includes('flipkart.com') && AFFILIATE_CONFIG.FLIPKART_AFFID && !parsed.searchParams.has('affid')) {
+        parsed.searchParams.set('affid', AFFILIATE_CONFIG.FLIPKART_AFFID);
+        link.href = parsed.toString();
+      }
+    } catch (_) {
+      // Leave malformed or relative URLs untouched
+    }
+
+    link.addEventListener('click', function () {
+      const item = link.getAttribute('data-merch-item') || 'unknown_merch';
+      const store = link.getAttribute('data-store') || 'partner';
+      const pagePath = window.location.pathname;
+
+      // Track in GA4 (Realtime -> Events -> affiliate_click)
+      if (typeof window.gtag === 'function') {
+        window.gtag('event', 'affiliate_click', {
+          merch_item: item,
+          store_name: store,
+          page_path: pagePath,
+          link_url: link.href
+        });
+      }
+
+      // Local debug counter so owner can verify tracking works in browser console
+      try {
+        const raw = localStorage.getItem(CLICK_LOG_KEY);
+        const log = raw ? JSON.parse(raw) : {};
+        const key = store + ':' + item;
+        log[key] = (log[key] || 0) + 1;
+        localStorage.setItem(CLICK_LOG_KEY, JSON.stringify(log));
+      } catch (_) {}
+    });
+  });
 
   // 1. Mobile Navigation Toggle
   const navToggle = document.getElementById('nav-toggle');

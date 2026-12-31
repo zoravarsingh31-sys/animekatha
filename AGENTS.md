@@ -54,7 +54,9 @@ Every blog post MUST include all of the following:
 - [ ] **Quick Summary Table** wrapped in `.summary-table-wrap` for horizontal mobile scrolling
 - [ ] **FAQ Section** using accessible `<details>/<summary>` accordions (4–6 real fan questions)
 - [ ] **AdSense Placeholder Slots** (`.ad-slot` — clearly marked, non-intrusive spacing: leaderboard, in-article, and post-end)
-- [ ] **Reusable Affiliate Merch Box** (`.merch-box`) featuring curated **Amazon India & Flipkart** anime merch links with **`rel="nofollow sponsored"`** and `target="_blank"`
+- [ ] **Reusable Affiliate Merch Box with Product Photos** (`.merch-box`) featuring **3 anime-specific picks: T-Shirt, Anime Figure, and Wall Poster** — each MUST include:
+  - A crisp product-style photo/visual thumbnail inside `.merch-thumb` (stored under `assets/merch/` or verified copyright-free aesthetic image — never watermarked stock or infringing retailer photos) with `.merch-type-badge` (`T-Shirt` / `Figure` / `Poster`)
+  - Curated **Amazon India & Flipkart** links with **`rel="nofollow sponsored noopener"`**, `target="_blank"`, and click-tracking attributes **`data-merch-item="<slug>"`** + **`data-store="amazon|flipkart"`** so `script.js` (`AFFILIATE_CONFIG`) automatically appends affiliate IDs and fires GA4 `affiliate_click` events (see `TRACKING_GUIDE.md`)
 - [ ] Consistent header (with `../assets/logo.svg`) and footer linking `about.html`, `contact.html`, `privacy-policy.html`, and `disclaimer.html`
 
 ---
