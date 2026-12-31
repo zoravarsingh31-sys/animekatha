@@ -1,0 +1,119 @@
+name: AnimeKatha Daily Build & Notification
+
+on:
+  schedule:
+    # Runs daily at 04:30 UTC (10:00 AM IST)
+    - cron: '30 4 * * *'
+  push:
+    branches: [ main ]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate-and-notify:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Validate AnimeKatha core files & Auto-Media/SEO rules
+        run: |
+          python3 - <<'PY'
+          import glob, os, re, sys
+
+          required_files = [
+              "AGENTS.md",
+              "assets/logo.svg",
+              "index.html",
+              "style.css",
+              "script.js",
+              "about.html",
+              "contact.html",
+              "privacy-policy.html",
+              "disclaimer.html",
+              "daily_notify.md",
+          ]
+          missing = [f for f in required_files if not os.path.isfile(f)]
+          if missing:
+              print(f"ERROR: Missing core files: {missing}")
+              sys.exit(1)
+
+          index_html = open("index.html", encoding="utf-8").read()
+          posts = sorted(glob.glob("posts/*.html"))
+          if not posts:
+              print("ERROR: No blog posts found in posts/")
+              sys.exit(1)
+
+          errors = []
+          for post in posts:
+              html = open(post, encoding="utf-8").read()
+              fname = os.path.basename(post)
+              if f"posts/{fname}" not in index_html:
+                  errors.append(f"{post}: Not linked in index.html")
+              h1_count = len(re.findall(r"<h1[\s>]", html, re.I))
+              if h1_count != 1:
+                  errors.append(f"{post}: Expected 1 <h1>, found {h1_count}")
+              if "hero-banner" not in html or "onerror=" not in html:
+                  errors.append(f"{post}: Missing hero banner or SVG/CSS error fallback")
+              if not re.search(r"youtube(-nocookie)?\.com/embed/", html):
+                  errors.append(f"{post}: Missing 16:9 YouTube iframe embed")
+              if "summary-table" not in html:
+                  errors.append(f"{post}: Missing summary table")
+              if "faq-item" not in html:
+                  errors.append(f"{post}: Missing FAQ section")
+              if "ad-slot" not in html:
+                  errors.append(f"{post}: Missing AdSense ad placeholder slot")
+              if 'rel="nofollow sponsored' not in html:
+                  errors.append(f"{post}: Missing affiliate rel=\"nofollow sponsored\" links")
+
+          if errors:
+              print("VALIDATION FAILED:")
+              for e in errors:
+                  print(" -", e)
+              sys.exit(1)
+
+          print(f"OK: Validated {len(required_files)} core files and {len(posts)} post(s).")
+          PY
+
+      - name: Generate Daily Publish Notification summary
+        run: |
+          POST_COUNT=$(ls -1 posts/*.html | wc -l | tr -d ' ')
+          LATEST_ENTRY=$(awk '/^## Log Entry/{count++; if(count==1){flag=1} else {exit}} flag{print}' daily_notify.md | head -n 30)
+          {
+            echo "## Daily Publish Notification — AnimeKatha"
+            echo ""
+            echo "- **Total Live Posts:** ${POST_COUNT}"
+            echo "- **Run UTC Time:** $(date -u '+%Y-%m-%d %H:%M:%S UTC')"
+            echo ""
+            echo "### Latest Logged Entry (\`daily_notify.md\`)"
+            echo ""
+            echo "${LATEST_ENTRY}"
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      # ------------------------------------------------------------------
+      # Optional: Trigger Netlify Deploy Hook
+      # Add NETLIFY_BUILD_HOOK_URL in GitHub Repo -> Settings -> Secrets
+      # ------------------------------------------------------------------
+      - name: Trigger Netlify build (optional)
+        if: env.NETLIFY_BUILD_HOOK_URL != ''
+        env:
+          NETLIFY_BUILD_HOOK_URL: ${{ secrets.NETLIFY_BUILD_HOOK_URL }}
+        run: curl -fsSL -X POST -d '{}' "$NETLIFY_BUILD_HOOK_URL"
+
+      # ------------------------------------------------------------------
+      # Optional: Send Discord Webhook Notification
+      # Add DISCORD_WEBHOOK_URL in GitHub Repo -> Settings -> Secrets
+      # ------------------------------------------------------------------
+      - name: Notify Discord (optional)
+        if: env.DISCORD_WEBHOOK_URL != ''
+        env:
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+        run: |
+          POST_COUNT=$(ls -1 posts/*.html | wc -l | tr -d ' ')
+          MSG="📢 **AnimeKatha Daily Check Passed** | Live Guides: ${POST_COUNT} | Check GitHub Actions summary & daily_notify.md for latest post details."
+          curl -fsSL -H "Content-Type: application/json" \
+            -d "{\"content\": \"${MSG}\"}" \
+            "$DISCORD_WEBHOOK_URL"

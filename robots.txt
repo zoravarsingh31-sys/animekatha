@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://zoravarsingh31-sys.github.io/animekatha/sitemap.xml

@@ -1,0 +1,16 @@
+# System & environment files (never push to GitHub)
+.android/
+.bash_logout
+.bashrc
+.gemini/
+.gradle/
+.profile
+.ssh/
+.cache/
+.config/
+.gitconfig
+.local/
+upload/
+*.log
+.DS_Store
+Thumbs.db

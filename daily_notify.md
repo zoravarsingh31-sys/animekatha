@@ -1,0 +1,65 @@
+# AnimeKatha — Daily Automation & Notification Log
+
+> Permanent log of every guide published on **AnimeKatha** (*"Har Anime Ki Kahani, Sahi Sequence Aur Guides"*).
+> Live Site: https://zoravarsingh31-sys.github.io/animekatha/
+> Repository: https://github.com/zoravarsingh31-sys/animekatha
+> Every daily run MUST append a new entry below and output a short **Daily Publish Notification** summary at the end of the run.
+
+---
+
+## Log Entry #002 — 2026-12-31
+
+- **Date:** 2026-12-31
+- **Published Post Title:** Jujutsu Kaisen Domain Expansion Explained: Gojo, Sukuna, Yuta & Top 12+
+- **Category:** Power Guides
+- **File Path:** `posts/jujutsu-kaisen-domain-expansion-explained.html`
+- **Live Link:** https://zoravarsingh31-sys.github.io/animekatha/posts/jujutsu-kaisen-domain-expansion-explained.html
+- **Target Keywords:** `Jujutsu Kaisen Domain Expansion explained`, `JJK Domain Expansion list Hindi`, `Gojo Unlimited Void`, `Sukuna Malevolent Shrine`, `open barrier domain`, `Hakari Idle Death Gamble`, `Yuta domain`, `Crunchyroll India`
+- **Media Added:**
+  - **Hero Banner:** `https://images.unsplash.com/photo-1563863251222-11d3e3bd3b62?fm=jpg&q=80&w=1600&auto=format&fit=crop` (verified HTTP 200 Shibuya neon night aesthetic + automatic CSS gradient & inline SVG fallback)
+  - **YouTube 16:9 Embed:** `https://www.youtube.com/embed/MPfZhgLiK6w` (*JUJUTSU KAISEN The Culling Game | Official Trailer — Crunchyroll*)
+- **SEO & Monetization Verified:**
+  - Meta title, description, OpenGraph, Twitter Card, `Article` + `FAQPage` JSON-LD schemas
+  - Quick Summary Table (12 major domains, users, barrier type, effects)
+  - 5-item FAQ accordion
+  - 3 AdSense placeholder slots (`.ad-slot`)
+  - Amazon India & Flipkart JJK merch affiliate box (`rel="nofollow sponsored"`)
+  - Linked on `index.html` (`#posts-grid`) and `sitemap.xml`
+- **Status:** Live on GitHub Pages
+
+---
+
+## Log Entry #001 — 2026-12-31
+
+- **Date:** 2026-12-31
+- **Published Post Title:** Attack on Titan Watch Order 2026: Complete Sahi Sequence (Seasons, OVAs & The Last Attack)
+- **Category:** Watch Orders
+- **File Path:** `posts/attack-on-titan-watch-order.html`
+- **Live Link:** https://zoravarsingh31-sys.github.io/animekatha/posts/attack-on-titan-watch-order.html
+- **Target Keywords:** `Attack on Titan watch order`, `AoT watch order Hindi`, `Shingeki no Kyojin watch order`, `AoT OVAs order`, `Attack on Titan The Last Attack`, `AoT filler list`, `Crunchyroll India`
+- **Media Added:**
+  - **Hero Banner:** `https://images.unsplash.com/photo-1563089145-599997674d42?fm=jpg&q=80&w=1600&auto=format&fit=crop` (copyright-free neon crimson/purple aesthetic + automatic CSS gradient & inline SVG fallback on error)
+  - **YouTube 16:9 Embed:** `https://www.youtube.com/embed/3xNH23QkNpk` (*Attack on Titan: THE LAST ATTACK | Official Trailer — Crunchyroll*)
+- **SEO & Monetization Verified:**
+  - Meta title, meta description, OpenGraph, Twitter Card, `Article` + `FAQPage` JSON-LD schemas
+  - Quick Summary Table (all 89 main episodes + 8 OAD/OVAs + *The Last Attack* movie)
+  - 5-item FAQ accordion
+  - 3 AdSense placeholder slots (`.ad-slot`)
+  - Amazon India & Flipkart merch affiliate box (`rel="nofollow sponsored"`)
+  - Linked on `index.html` (Hero Spotlight + Post Grid) and `sitemap.xml`
+- **Status:** Live on GitHub Pages
+
+---
+
+## Notification Template (Copy for Future Runs)
+
+```text
+📢 Daily Publish Notification — AnimeKatha
+• Date: YYYY-MM-DD
+• Post Title: <Title>
+• Category: <Watch Orders | Power Guides | News | Merch>
+• Target Keywords: <kw1, kw2, kw3>
+• Media Added: Hero banner (Unsplash + SVG fallback) + 16:9 Official YouTube Trailer
+• Live Link: https://zoravarsingh31-sys.github.io/animekatha/posts/<slug>.html
+• Index Updated: Yes | Duplicate Check: Passed | AdSense/Affiliate Slots: Ready
+```

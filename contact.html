@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | AnimeKatha</title>
+  <meta name="description" content="AnimeKatha team se sampark karein — anime watch order requests, content corrections, sponsorships, ya copyright inquiries ke liye.">
+  <meta property="og:title" content="Contact Us | AnimeKatha">
+  <meta property="og:description" content="Anime guide requests, collaborations, ya feedback bhejein.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="AnimeKatha">
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-link" aria-label="AnimeKatha Home">
+        <img src="assets/logo.svg" alt="AnimeKatha" class="brand-logo" width="210" height="42">
+      </a>
+      <button type="button" class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="site-nav">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Primary Navigation">
+        <a href="index.html">Home</a>
+        <a href="index.html#guides">Guides</a>
+        <a href="about.html">About</a>
+        <a href="contact.html" class="active">Contact</a>
+        <a href="posts/attack-on-titan-watch-order.html" class="nav-cta">Latest Guide</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <span class="hero-kicker">Get In Touch</span>
+        <h1>Contact AnimeKatha</h1>
+        <p>Kisi anime ka watch order request karna ho, correction batana ho, ya collaboration / copyright inquiry ho — neeche form fill karein.</p>
+      </div>
+    </section>
+
+    <section class="page-body">
+      <div class="container">
+        <div class="info-grid">
+          <div class="info-card">
+            <h2>Send Us a Message</h2>
+            <form id="contact-form">
+              <div class="form-group">
+                <label for="contact-name">Aapka Naam</label>
+                <input type="text" id="contact-name" name="name" class="form-control" placeholder="e.g., Rohan Sharma" required>
+              </div>
+              <div class="form-group">
+                <label for="contact-email">Email Address</label>
+                <input type="email" id="contact-email" name="email" class="form-control" placeholder="you@example.com" required>
+              </div>
+              <div class="form-group">
+                <label for="contact-topic">Subject</label>
+                <select id="contact-topic" name="topic" class="form-control">
+                  <option value="guide-request">Anime Guide / Watch Order Request</option>
+                  <option value="correction">Fact Check / Correction</option>
+                  <option value="merch">Affiliate / Merch Partnership</option>
+                  <option value="copyright">Copyright / Fair-Use Notice</option>
+                  <option value="other">General Feedback</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="contact-message">Message</label>
+                <textarea id="contact-message" name="message" class="form-control" placeholder="Kaunse anime ka guide chahiye ya kya feedback hai..." required></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary">Send Message</button>
+              <div class="form-status" id="form-status" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+
+          <div class="info-card">
+            <h2>Direct Details</h2>
+            <p><strong>Editorial Email:</strong> <code>contact@animekatha.in</code> <em>(replace with your active inbox after domain setup)</em></p>
+            <p><strong>Response Time:</strong> Normally 24&ndash;48 ghante ke andar.</p>
+            <p><strong>Publishing Focus:</strong> Watch orders, filler lists, power scaling explanations, India OTT streaming updates, aur curated merch recommendations.</p>
+            <div class="callout callout-purple">
+              <strong>Static Site Setup Tip:</strong> Netlify par deploy karte waqt form tag mein <code>data-netlify="true"</code> add kar dein, ya Formspree endpoint connect kar dein taaki submissions direct email par aayein.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand-link" aria-label="AnimeKatha Home">
+            <img src="assets/logo.svg" alt="AnimeKatha" class="brand-logo" width="190" height="38">
+          </a>
+          <p>Har Anime Ki Kahani, Sahi Sequence Aur Guides. Indian anime community ke liye fast, accurate, aur clutter-free Hinglish guides.</p>
+        </div>
+        <div class="footer-col">
+          <h3>Categories</h3>
+          <ul class="footer-links">
+            <li><a href="index.html#watch-orders">Watch Orders</a></li>
+            <li><a href="index.html#power-guides">Power Guides</a></li>
+            <li><a href="index.html#news">Anime News</a></li>
+            <li><a href="index.html#merch">Merch Picks</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Site &amp; Legal</h3>
+          <ul class="footer-links">
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="privacy-policy.html">Privacy Policy</a></li>
+            <li><a href="disclaimer.html">Disclaimer</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 AnimeKatha. All rights reserved.</span>
+        <span>Built for Indian anime fans &bull; Fair-use &amp; legal streaming only.</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="cookie-banner" id="cookie-banner" role="dialog" aria-label="Cookie notice">
+    <span>Hum essential cookies aur ad personalization (Google AdSense) ke liye cookies use karte hain. <a href="privacy-policy.html">Privacy Policy</a></span>
+    <div class="cookie-actions">
+      <button type="button" class="btn btn-secondary" id="cookie-dismiss">Essential Only</button>
+      <button type="button" class="btn btn-primary" id="cookie-accept">Accept</button>
+    </div>
+  </div>
+  <script src="script.js" defer></script>
+</body>
+</html>
