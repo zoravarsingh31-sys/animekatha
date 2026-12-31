@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-label="Upcoming Anime 2027 Hindi and English Releases Thumbnail">
+  <defs>
+    <linearGradient id="bg27" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2b0719"/>
+      <stop offset="48%" stop-color="#150a2e"/>
+      <stop offset="100%" stop-color="#06060d"/>
+    </linearGradient>
+    <radialGradient id="sun27" cx="72%" cy="38%" r="42%">
+      <stop offset="0%" stop-color="#ff2e55" stop-opacity="0.88"/>
+      <stop offset="45%" stop-color="#a855f7" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#06060d" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gold27" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#fbbf24"/>
+      <stop offset="100%" stop-color="#ff2e55"/>
+    </linearGradient>
+    <filter id="glow27" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="12" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1280" height="720" fill="url(#bg27)"/>
+  <circle cx="910" cy="275" r="320" fill="url(#sun27)"/>
+  <!-- Rising eclipse disk -->
+  <circle cx="910" cy="280" r="158" fill="#ff2e55" opacity="0.9"/>
+  <circle cx="910" cy="280" r="142" fill="#0d0818"/>
+  <circle cx="910" cy="280" r="158" fill="none" stroke="#fbbf24" stroke-width="3" opacity="0.65" filter="url(#glow27)"/>
+
+  <!-- Dynamic speedlines -->
+  <g stroke="#ff2e55" stroke-opacity="0.22" stroke-width="2">
+    <line x1="0" y1="640" x2="1280" y2="80"/>
+    <line x1="160" y1="720" x2="1280" y2="190"/>
+    <line x1="0" y1="420" x2="960" y2="0"/>
+  </g>
+
+  <!-- Stylized Tokyo skyscraper skyline silhouette -->
+  <path d="M0 720 L0 560 L62 560 L62 500 L124 500 L124 580 L175 580 L175 430 L248 430 L248 530 L310 530 L310 470 L370 470 L370 600 L430 600 L430 490 L520 490 L520 555 L600 555 L600 445 L672 445 L672 520 L740 520 L740 390 L790 390 L790 340 L806 340 L806 390 L842 390 L842 525 L920 525 L920 420 L995 420 L995 510 L1065 510 L1065 460 L1145 460 L1145 550 L1215 550 L1215 480 L1280 480 L1280 720 Z" fill="#07060d" opacity="0.95"/>
+  <!-- Neon skyline window streaks -->
+  <g fill="#ff2e55" opacity="0.55">
+    <rect x="190" y="458" width="14" height="5"/><rect x="214" y="458" width="14" height="5"/>
+    <rect x="615" y="472" width="12" height="5"/><rect x="758" y="420" width="16" height="5"/>
+    <rect x="938" y="446" width="14" height="5"/>
+  </g>
+  <g fill="#a855f7" opacity="0.65">
+    <rect x="190" y="480" width="24" height="4"/><rect x="448" y="518" width="18" height="4"/>
+    <rect x="1082" y="484" width="22" height="4"/><rect x="758" y="444" width="24" height="4"/>
+  </g>
+
+  <!--Katana diagonal slash + warrior silhouette -->
+  <g transform="translate(860, 120)">
+    <path d="M-12 310 L-44 430 L12 430 L28 335 L58 430 L110 430 L64 295 Z" fill="#05050a"/>
+    <path d="M-24 195 L18 175 L62 195 L98 282 L42 308 L-34 308 L-68 272 Z" fill="#090710"/>
+    <path d="M-56 218 Q-145 268 -132 370 Q-72 340 -36 290 Z" fill="#180814"/>
+    <circle cx="18" cy="140" r="34" fill="#090710"/>
+    <path d="M-24 134 Q-6 86 48 102 Q62 110 52 146 L26 128 Z" fill="#090710"/>
+    <!-- Katana blade -->
+    <path d="M-38 258 L190 52 L198 62 L-22 272 Z" fill="#f8fafc" filter="url(#glow27)"/>
+    <path d="M-38 258 L190 52" stroke="#ff2e55" stroke-width="2" opacity="0.8"/>
+  </g>
+
+  <!-- Left editorial typography -->
+  <rect x="64" y="64" width="256" height="42" rx="6" fill="#ff2e55"/>
+  <text x="192" y="92" text-anchor="middle" font-family="'Space Grotesk', system-ui, sans-serif" font-size="18" font-weight="800" letter-spacing="2.2" fill="#ffffff">HINDI &amp; ENG DUB</text>
+
+  <text x="64" y="275" font-family="'Space Grotesk', system-ui, sans-serif" font-size="168" font-weight="800" letter-spacing="-6" fill="url(#gold27)">2027</text>
+  <text x="68" y="348" font-family="'Space Grotesk', system-ui, sans-serif" font-size="56" font-weight="800" letter-spacing="-1" fill="#f8fafc">UPCOMING ANIME</text>
+  <text x="70" y="398" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="25" font-weight="600" fill="#cbd5e1">Release Dates &#8226; Trailers &#8226; Backstory</text>
+
+  <!-- Series pill strip -->
+  <g transform="translate(68, 444)" font-family="'JetBrains Mono', monospace" font-size="15" font-weight="700" fill="#fde68a">
+    <rect x="0" y="0" width="122" height="34" rx="5" fill="rgba(255,46,85,0.2)" stroke="#ff2e55" stroke-width="1.5"/>
+    <text x="61" y="22" text-anchor="middle">SEKIRO</text>
+    <rect x="134" y="0" width="160" height="34" rx="5" fill="rgba(168,85,247,0.2)" stroke="#a855f7" stroke-width="1.5"/>
+    <text x="214" y="22" text-anchor="middle" fill="#e9d5ff">KAGURABACHI</text>
+    <rect x="306" y="0" width="132" height="34" rx="5" fill="rgba(251,191,36,0.18)" stroke="#fbbf24" stroke-width="1.5"/>
+    <text x="372" y="22" text-anchor="middle">JJK S4</text>
+  </g>
+
+  <!-- Subtle AnimeKatha corner stamp -->
+  <text x="68" y="676" font-family="'Space Grotesk', system-ui, sans-serif" font-size="20" font-weight="800" letter-spacing="1" fill="rgba(248,250,252,0.55)">ANIME<tspan fill="#ff2e55">KATHA</tspan></text>
+</svg>

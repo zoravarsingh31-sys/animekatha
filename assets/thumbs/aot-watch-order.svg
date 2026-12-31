@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-label="Attack on Titan Watch Order 2026 Thumbnail">
+  <defs>
+    <linearGradient id="bgaot" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3b0916"/>
+      <stop offset="48%" stop-color="#1c0d1b"/>
+      <stop offset="100%" stop-color="#07070c"/>
+    </linearGradient>
+    <radialGradient id="glAot" cx="76%" cy="32%" r="48%">
+      <stop offset="0%" stop-color="#ff2e55" stop-opacity="0.72"/>
+      <stop offset="55%" stop-color="#991b1b" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#07070c" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1280" height="720" fill="url(#bgaot)"/>
+  <circle cx="965" cy="230" r="360" fill="url(#glAot)"/>
+
+  <!-- Giant fortress wall silhouette -->
+  <path d="M620 720 L620 330 L680 330 L680 285 L728 285 L728 330 L795 330 L795 280 L842 280 L842 330 L918 330 L918 260 L982 260 L982 330 L1052 330 L1052 282 L1104 282 L1104 330 L1182 330 L1182 272 L1238 272 L1238 330 L1280 330 L1280 720 Z" fill="#09070c"/>
+  <!-- Red lightning bolt in sky -->
+  <path d="M980 20 L930 160 L972 178 L905 320" fill="none" stroke="#fef08a" stroke-width="5" stroke-linejoin="round" opacity="0.88"/>
+  <path d="M980 20 L930 160 L972 178 L905 320" fill="none" stroke="#ff2e55" stroke-width="14" stroke-linejoin="round" opacity="0.32"/>
+
+  <!-- Twin Scout blades & soaring birds -->
+  <g transform="translate(880, 440)">
+    <path d="M-120 90 L130 -150 L146 -134 L-96 112 Z" fill="#e2e8f0" opacity="0.9"/>
+    <path d="M120 90 L-130 -150 L-146 -134 L96 112 Z" fill="#cbd5e1" opacity="0.72"/>
+  </g>
+  <g fill="#0b060a" opacity="0.85">
+    <path d="M770 155 Q790 135 812 152 Q832 135 852 155 Q832 148 812 162 Q792 148 770 155 Z"/>
+    <path d="M1070 185 Q1086 170 1104 182 Q1122 170 1138 185 Q1122 179 1104 190 Q1086 179 1070 185 Z"/>
+    <path d="M845 215 Q858 202 872 212 Q886 202 899 215 Q886 210 872 218 Q858 210 845 215 Z"/>
+  </g>
+
+  <!-- Minimalist emblem crest -->
+  <g transform="translate(95, 455)" opacity="0.92">
+    <path d="M0 0 L28 -18 L56 0 L48 34 L28 48 L8 34 Z" fill="rgba(255,46,85,0.22)" stroke="#ff2e55" stroke-width="2"/>
+    <path d="M14 2 L28 -10 L42 2 L35 28 L21 28 Z" fill="#f8fafc" opacity="0.88"/>
+  </g>
+
+  <!-- Left editorial typography -->
+  <rect x="64" y="64" width="222" height="42" rx="6" fill="#ff2e55"/>
+  <text x="175" y="92" text-anchor="middle" font-family="'Space Grotesk', system-ui, sans-serif" font-size="18" font-weight="800" letter-spacing="2.2" fill="#ffffff">WATCH ORDER</text>
+
+  <text x="64" y="232" font-family="'Space Grotesk', system-ui, sans-serif" font-size="88" font-weight="800" letter-spacing="-2.5" fill="#f8fafc">ATTACK ON</text>
+  <text x="64" y="328" font-family="'Space Grotesk', system-ui, sans-serif" font-size="118" font-weight="800" letter-spacing="-4" fill="#ff2e55">TITAN</text>
+  <text x="68" y="384" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="25" font-weight="600" fill="#cbd5e1">S1–S4 &#8226; All 8 OVAs &#8226; The Last Attack</text>
+
+  <g transform="translate(172, 456)" font-family="'JetBrains Mono', monospace" font-size="15" font-weight="700">
+    <rect x="0" y="0" width="136" height="34" rx="5" fill="rgba(52,211,153,0.16)" stroke="#34d399" stroke-width="1.5"/>
+    <text x="68" y="22" text-anchor="middle" fill="#6ee7b7">0% FILLER</text>
+    <rect x="148" y="0" width="128" height="34" rx="5" fill="rgba(255,46,85,0.18)" stroke="#ff2e55" stroke-width="1.5"/>
+    <text x="212" y="22" text-anchor="middle" fill="#fecdd3">89 MAIN EPS</text>
+  </g>
+
+  <text x="68" y="676" font-family="'Space Grotesk', system-ui, sans-serif" font-size="20" font-weight="800" letter-spacing="1" fill="rgba(248,250,252,0.58)">ANIME<tspan fill="#ff2e55">KATHA</tspan></text>
+</svg>

@@ -1,0 +1,18 @@
+{
+  "name": "AnimeKatha — Har Anime Ki Kahani, Sahi Sequence Aur Guides",
+  "short_name": "AnimeKatha",
+  "description": "Indian anime fans ke liye Hinglish watch orders, filler lists, power guides, 2027 news & merch picks.",
+  "start_url": "/animekatha/",
+  "scope": "/animekatha/",
+  "display": "standalone",
+  "background_color": "#07070d",
+  "theme_color": "#07070d",
+  "icons": [
+    {
+      "src": "/animekatha/assets/logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

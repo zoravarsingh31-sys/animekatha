@@ -285,4 +285,59 @@
     if (cookieAccept) cookieAccept.addEventListener('click', function () { closeBanner('accepted'); });
     if (cookieDismiss) cookieDismiss.addEventListener('click', function () { closeBanner('essential'); });
   }
+
+  // 8. Quick Search Chips on Homepage
+  document.querySelectorAll('.chip-btn[data-search]').forEach(function (chip) {
+    chip.addEventListener('click', function () {
+      if (!searchInput) return;
+      searchInput.value = chip.getAttribute('data-search') || '';
+      activeCategory = 'all';
+      filterBtns.forEach(function (b) {
+        const isAll = b.getAttribute('data-filter') === 'all';
+        b.classList.toggle('active', isAll);
+        b.setAttribute('aria-pressed', String(isAll));
+      });
+      applyFilters();
+      const guides = document.getElementById('guides');
+      if (guides) guides.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+  });
+
+  // 9. Auto-wire WhatsApp & X/Twitter Share Buttons on Posts
+  const pageUrl = encodeURIComponent(window.location.href);
+  const pageTitle = encodeURIComponent(document.title.replace(/\s*\|\s*AnimeKatha$/, ''));
+  document.querySelectorAll('[data-share="whatsapp"]').forEach(function (el) {
+    el.href = 'https://api.whatsapp.com/send?text=' + pageTitle + '%20—%20' + pageUrl;
+  });
+  document.querySelectorAll('[data-share="twitter"]').forEach(function (el) {
+    el.href = 'https://twitter.com/intent/tweet?text=' + pageTitle + '&url=' + pageUrl;
+  });
+
+  // 10. Newsletter Form Handler (Static Demo Mode)
+  const newsForm = document.getElementById('newsletter-form');
+  const newsStatus = document.getElementById('newsletter-status');
+  if (newsForm && newsStatus) {
+    newsForm.addEventListener('submit', function (e) {
+      e.preventDefault();
+      newsStatus.textContent = 'Shukriya! Aapka email save ho gaya — RSS feed (/feed.xml) bhi subscribe kar sakte ho.';
+      newsStatus.classList.add('visible');
+      newsForm.reset();
+    });
+  }
+
+  // 11. Floating Back-to-Top Button
+  const btt = document.createElement('button');
+  btt.type = 'button';
+  btt.className = 'back-to-top';
+  btt.setAttribute('aria-label', 'Back to top');
+  btt.innerHTML = '&uarr;';
+  document.body.appendChild(btt);
+
+  window.addEventListener('scroll', function () {
+    btt.classList.toggle('visible', window.scrollY > 420);
+  }, { passive: true });
+
+  btt.addEventListener('click', function () {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
 })();

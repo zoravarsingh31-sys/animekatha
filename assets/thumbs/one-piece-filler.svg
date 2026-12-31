@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-label="One Piece Filler List 2027 Thumbnail">
+  <defs>
+    <linearGradient id="bgop" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#351908"/>
+      <stop offset="48%" stop-color="#191130"/>
+      <stop offset="100%" stop-color="#060913"/>
+    </linearGradient>
+    <radialGradient id="sunop" cx="76%" cy="42%" r="44%">
+      <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.82"/>
+      <stop offset="45%" stop-color="#f97316" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#060913" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="goldop" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#fef08a"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+    <filter id="glowop" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="10" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1280" height="720" fill="url(#bgop)"/>
+  <circle cx="965" cy="300" r="330" fill="url(#sunop)"/>
+  <!-- Compass rose background ring -->
+  <g transform="translate(955, 290)" stroke="#fbbf24" stroke-opacity="0.24" fill="none">
+    <circle r="210" stroke-width="2" stroke-dasharray="14 10"/>
+    <circle r="172" stroke-width="1.5"/>
+    <path d="M0 -240 L18 -20 L240 0 L18 20 L0 240 L-18 20 L-240 0 L-18 -20 Z" fill="#fbbf24" fill-opacity="0.08"/>
+  </g>
+
+  <!-- Stylized giant Straw Hat emblem -->
+  <g transform="translate(955, 305)" filter="url(#glowop)">
+    <path d="M-112 20 Q-112 -98 0 -98 Q112 -98 112 20 Z" fill="#fbbf24"/>
+    <rect x="-112" y="-12" width="224" height="32" fill="#dc2626"/>
+    <ellipse cx="0" cy="26" rx="188" ry="38" fill="#f59e0b"/>
+    <ellipse cx="0" cy="26" rx="188" ry="38" fill="none" stroke="#fef08a" stroke-width="3" opacity="0.65"/>
+    <ellipse cx="0" cy="24" rx="126" ry="20" fill="none" stroke="#78350f" stroke-width="2" opacity="0.35"/>
+  </g>
+
+  <!-- Dramatic ocean wave layers -->
+  <path d="M0 540 Q180 480 360 535 T720 530 T1080 545 T1280 510 L1280 720 L0 720 Z" fill="#0d1b2a" opacity="0.92"/>
+  <path d="M0 595 Q210 548 420 600 T840 590 T1280 580 L1280 720 L0 720 Z" fill="#070d19"/>
+  <path d="M0 540 Q180 480 360 535 T720 530 T1080 545 T1280 510" fill="none" stroke="#fbbf24" stroke-width="2.5" opacity="0.45"/>
+
+  <!-- Left editorial typography -->
+  <rect x="64" y="64" width="236" height="42" rx="6" fill="#f59e0b"/>
+  <text x="182" y="92" text-anchor="middle" font-family="'Space Grotesk', system-ui, sans-serif" font-size="18" font-weight="800" letter-spacing="2.2" fill="#111827">SKIP 94 EPISODES</text>
+
+  <text x="64" y="258" font-family="'Space Grotesk', system-ui, sans-serif" font-size="108" font-weight="800" letter-spacing="-3" fill="url(#goldop)">ONE PIECE</text>
+  <text x="68" y="330" font-family="'Space Grotesk', system-ui, sans-serif" font-size="56" font-weight="800" letter-spacing="-1" fill="#f8fafc">FILLER LIST 2027</text>
+  <text x="70" y="382" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="25" font-weight="600" fill="#e2e8f0">Canon vs Skip &#8226; Save 38 Hours</text>
+
+  <g transform="translate(68, 428)" font-family="'JetBrains Mono', monospace" font-size="15" font-weight="700">
+    <rect x="0" y="0" width="166" height="34" rx="5" fill="rgba(251,191,36,0.18)" stroke="#fbbf24" stroke-width="1.5"/>
+    <text x="83" y="22" text-anchor="middle" fill="#fde68a">ONLY 8% FILLER</text>
+    <rect x="178" y="0" width="150" height="34" rx="5" fill="rgba(255,46,85,0.2)" stroke="#ff2e55" stroke-width="1.5"/>
+    <text x="253" y="22" text-anchor="middle" fill="#fecdd3">G-8 MUST WATCH</text>
+  </g>
+
+  <text x="68" y="676" font-family="'Space Grotesk', system-ui, sans-serif" font-size="20" font-weight="800" letter-spacing="1" fill="rgba(248,250,252,0.58)">ANIME<tspan fill="#ff2e55">KATHA</tspan></text>
+</svg>

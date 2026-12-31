@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-label="Jujutsu Kaisen Domain Expansion Explained Thumbnail">
+  <defs>
+    <linearGradient id="bgjjk" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#190730"/>
+      <stop offset="50%" stop-color="#2c0826"/>
+      <stop offset="100%" stop-color="#06060d"/>
+    </linearGradient>
+    <radialGradient id="voidjjk" cx="76%" cy="50%" r="44%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.92"/>
+      <stop offset="18%" stop-color="#c084fc" stop-opacity="0.85"/>
+      <stop offset="48%" stop-color="#a855f7" stop-opacity="0.38"/>
+      <stop offset="78%" stop-color="#ff2e55" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#06060d" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="purpjjk" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#c084fc"/>
+      <stop offset="100%" stop-color="#ff2e55"/>
+    </linearGradient>
+    <filter id="glowjjk" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="12" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1280" height="720" fill="url(#bgjjk)"/>
+  <circle cx="960" cy="360" r="350" fill="url(#voidjjk)"/>
+
+  <!-- Concentric Infinite Void / Domain rings -->
+  <g transform="translate(960, 360)" fill="none" filter="url(#glowjjk)">
+    <circle r="248" stroke="#a855f7" stroke-width="2.5" stroke-dasharray="22 14" opacity="0.65"/>
+    <circle r="204" stroke="#ff2e55" stroke-width="3" opacity="0.72"/>
+    <circle r="158" stroke="#e9d5ff" stroke-width="2" stroke-dasharray="8 8" opacity="0.7"/>
+    <circle r="108" fill="#07050f" stroke="url(#purpjjk)" stroke-width="6"/>
+    <circle r="48" fill="#0b0816" stroke="#ffffff" stroke-width="2.5" opacity="0.88"/>
+    <circle r="12" fill="#ffffff"/>
+  </g>
+
+  <!-- Crimson shrine silhouette intersecting bottom-right -->
+  <g transform="translate(815, 455)" fill="#07050c" opacity="0.92">
+    <rect x="64" y="55" width="22" height="175"/>
+    <rect x="204" y="55" width="22" height="175"/>
+    <path d="M10 38 Q145 58 280 38 L272 62 Q145 78 18 62 Z" fill="#180814" stroke="#ff2e55" stroke-width="2"/>
+    <rect x="38" y="88" width="214" height="16" fill="#180814"/>
+  </g>
+
+  <!-- Energy shard lines -->
+  <g stroke="#c084fc" stroke-opacity="0.32" stroke-width="2">
+    <line x1="650" y1="0" x2="1280" y2="390"/>
+    <line x1="620" y1="720" x2="1280" y2="310"/>
+  </g>
+
+  <!-- Left editorial typography -->
+  <rect x="64" y="64" width="220" height="42" rx="6" fill="#a855f7"/>
+  <text x="174" y="92" text-anchor="middle" font-family="'Space Grotesk', system-ui, sans-serif" font-size="18" font-weight="800" letter-spacing="2.2" fill="#ffffff">POWER GUIDE</text>
+
+  <text x="64" y="232" font-family="'Space Grotesk', system-ui, sans-serif" font-size="88" font-weight="800" letter-spacing="-2.5" fill="#f8fafc">DOMAIN</text>
+  <text x="64" y="322" font-family="'Space Grotesk', system-ui, sans-serif" font-size="96" font-weight="800" letter-spacing="-3" fill="url(#purpjjk)">EXPANSION</text>
+  <text x="68" y="378" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="25" font-weight="600" fill="#cbd5e1">Gojo &#8226; Sukuna &#8226; Yuta &#8226; Hakari &#8226; Higuruma</text>
+
+  <g transform="translate(68, 428)" font-family="'JetBrains Mono', monospace" font-size="15" font-weight="700">
+    <rect x="0" y="0" width="150" height="34" rx="5" fill="rgba(168,85,247,0.22)" stroke="#a855f7" stroke-width="1.5"/>
+    <text x="75" y="22" text-anchor="middle" fill="#e9d5ff">12+ DOMAINS</text>
+    <rect x="162" y="0" width="174" height="34" rx="5" fill="rgba(255,46,85,0.2)" stroke="#ff2e55" stroke-width="1.5"/>
+    <text x="249" y="22" text-anchor="middle" fill="#fecdd3">OPEN VS CLOSED</text>
+  </g>
+
+  <text x="68" y="676" font-family="'Space Grotesk', system-ui, sans-serif" font-size="20" font-weight="800" letter-spacing="1" fill="rgba(248,250,252,0.58)">ANIME<tspan fill="#ff2e55">KATHA</tspan></text>
+</svg>
