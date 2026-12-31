@@ -142,6 +142,29 @@
       color: #34d399;
       min-height: 1.1em;
     }
+    .pin-embed-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+      align-items: flex-start;
+    }
+    .pin-embed-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+      max-width: 100%;
+    }
+    .pin-embed-card a:not(.btn) {
+      color: #ff6b86;
+      font-size: 0.85rem;
+      text-decoration: underline;
+    }
   </style>
 </head>
 <body>
@@ -309,6 +332,23 @@
       </div>
     </section>
 
+    <!-- Section 3: Official Pinterest Pin Embeds (Zero Scraping / Full Attribution) -->
+    <section class="section" id="pinterest-picks">
+      <div class="container">
+        <div class="section-header">
+          <h2>Curated Pinterest Inspiration (Official Embed)</h2>
+          <span class="section-sub">Served via Official Pinterest Widget &bull; Full Creator Credit</span>
+        </div>
+
+        <div class="pin-embed-grid">
+          <div class="pin-embed-card">
+            <a data-pin-do="embedPin" data-pin-width="medium" href="https://www.pinterest.com/pin/590745676172206186/">View Pin on Pinterest</a>
+            <span class="merch-disclosure">Official Pinterest Embed &bull; Credit stays with original Pin creator</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- Monetization Merch Box -->
     <section class="section">
       <div class="container">
@@ -455,5 +495,6 @@
       });
     });
   </script>
+  <script async defer src="https://assets.pinterest.com/js/pinit.js"></script>
 </body>
 </html>
