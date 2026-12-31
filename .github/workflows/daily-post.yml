@@ -80,20 +80,38 @@ jobs:
           print(f"OK: Validated {len(required_files)} core files and {len(posts)} post(s).")
           PY
 
-      - name: Generate Daily Publish Notification summary
+      - name: Generate Daily Tracking & Publish Notification summary
         run: |
-          POST_COUNT=$(ls -1 posts/*.html | wc -l | tr -d ' ')
-          LATEST_ENTRY=$(awk '/^## Log Entry/{count++; if(count==1){flag=1} else {exit}} flag{print}' daily_notify.md | head -n 30)
-          {
-            echo "## Daily Publish Notification — AnimeKatha"
-            echo ""
-            echo "- **Total Live Posts:** ${POST_COUNT}"
-            echo "- **Run UTC Time:** $(date -u '+%Y-%m-%d %H:%M:%S UTC')"
-            echo ""
-            echo "### Latest Logged Entry (\`daily_notify.md\`)"
-            echo ""
-            echo "${LATEST_ENTRY}"
-          } >> "$GITHUB_STEP_SUMMARY"
+          python3 - <<'PY'
+          import glob, os, re, datetime
+          posts = sorted(glob.glob("posts/*.html"))
+          idx = open("index.html", encoding="utf-8").read()
+          cats = re.findall(r'class="post-card"[^>]*data-category="([^"]+)"', idx)
+          cat_counts = {c: cats.count(c) for c in sorted(set(cats))}
+          thumbs = len(glob.glob("assets/thumbs/*"))
+          aff_btns = sum(open(p, encoding="utf-8").read().count("data-merch-item=") for p in posts) + idx.count("data-merch-item=")
+          ad_slots = sum(open(p, encoding="utf-8").read().count("ad-slot") for p in posts) + idx.count("ad-slot")
+          js = open("script.js", encoding="utf-8").read()
+          amz_set = "YES" if re.search(r"AMAZON_IN_TAG:\s*'[^']+'", js) else "PENDING"
+          fk_set = "YES" if re.search(r"FLIPKART_AFFID:\s*'[^']+'", js) else "PENDING"
+          ga_set = "YES" if re.search(r"GA4_MEASUREMENT_ID:\s*'[^']+'", js) else "PENDING"
+          latest = ""
+          with open("daily_notify.md", encoding="utf-8") as f:
+              text = f.read()
+          m = re.search(r"(## Log Entry[\s\S]*?)(?:\n---\n|\Z)", text)
+          if m:
+              latest = m.group(1).strip()
+          summary = os.environ["GITHUB_STEP_SUMMARY"]
+          with open(summary, "a", encoding="utf-8") as out:
+              out.write("## Daily Tracking Summary — AnimeKatha\n\n")
+              out.write(f"- **Run UTC:** {datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%d %H:%M UTC')}\n")
+              out.write(f"- **Live Posts:** {len(posts)} | **Categories:** {cat_counts}\n")
+              out.write(f"- **Unique Thumbnails:** {thumbs} | **Tracked Affiliate CTAs:** {aff_btns} | **AdSense Slots:** {ad_slots}\n")
+              out.write(f"- **Tracking IDs:** Amazon IN=`{amz_set}` | Flipkart=`{fk_set}` | GA4=`{ga_set}`\n")
+              out.write("- **Live Site:** https://zoravarsingh31-sys.github.io/animekatha/\n\n")
+              out.write("### Latest Publish Log\n\n" + latest + "\n")
+          print(f"Summary generated: {len(posts)} posts, {aff_btns} tracked CTAs, {ad_slots} ad slots.")
+          PY
 
       # ------------------------------------------------------------------
       # Optional: Auto-publish new posts to Blogger.com via API v3

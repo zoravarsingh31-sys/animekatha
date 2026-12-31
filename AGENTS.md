@@ -15,28 +15,27 @@ Permanent operating manual for all AI agents and automated workflows maintaining
 
 ---
 
-## 2. Auto-Research & Daily Posting Workflow
+## 2. Auto-Research & Daily Posting Workflow (Target: 4 Posts / Day)
 Whenever asked to run the **daily post workflow**:
 1. **Check Existing Posts:** List all HTML files inside `posts/` and review `daily_notify.md` first. **NEVER duplicate** an already-published anime topic or slug.
-2. **Research Trending Indian Anime Searches:** Focus on high-intent topics Indian fans actively search for:
-   - Watch orders (seasons, movies, OVAs/OADs, chronological vs release order)
-   - Filler lists (canon vs skip episodes)
-   - Character power explanations & domain/ability breakdowns
-   - Season updates, theatrical release dates, & official streaming availability in India (Crunchyroll, Netflix, Prime Video, Muse Asia, Ani-One)
-   - Episode breakdowns & ending explanations
-3. **Verify Facts:** Always cross-check episode counts, arc names, OVA titles, and movie status before publishing. Never invent unverified release dates.
+2. **4-Post Daily Revenue Mix:** Every daily batch targets **4 distinct, high-intent guides** designed to maximize both organic SEO traffic and affiliate/AdSense income:
+   - **Post 1 (`watch-orders`):** Evergreen Watch Order or Filler List (e.g., Fate, Naruto, Bleach, Dragon Ball, Demon Slayer)
+   - **Post 2 (`power-guides`):** Character Power Breakdown, Ending Explained, or Arc Lore Guide
+   - **Post 3 (`news`):** Trending India Anime Release Dates, Hindi/English Dub Updates, Trailer Drops & Backstories
+   - **Post 4 (`merch`):** High-Buyer-Intent Buying Guide (e.g., best oversized anime t-shirts under ₹999, collectible figures, framed room posters) for 5x+ higher Amazon IN / Flipkart conversions
+3. **Verify Facts:** Always cross-check episode counts, arc names, OVA titles, movie status, and India OTT streaming availability (Crunchyroll, Netflix, Prime Video, Muse Asia, Ani-One). Never invent unverified release dates.
 4. **Writing Style:** Natural, engaging, spoiler-light Hinglish (easy to skim with bold highlights, bullet points, and clear step-by-step lists).
 5. **Slug Convention:** Lowercase kebab-case inside `posts/`, e.g., `posts/<anime-slug>-watch-order.html`.
-6. **Homepage Linking:** Immediately add a matching post card in `index.html` inside `#posts-grid` with the right `data-category` (`watch-orders`, `power-guides`, `news`, or `merch`), `data-title`, and `data-keywords` attributes so live search and category filters pick it up automatically.
+6. **Homepage, Sitemap & RSS Sync:** Immediately add matching post cards in `index.html` inside `#posts-grid` (updating filter counts and `#results-count`), add new URLs to `sitemap.xml` and `feed.xml`, and add cross-links in Related Guides.
 
 ---
 
 ## 3. Mandatory Auto-Media Rule
 Every single blog post inside `posts/` **MUST** automatically include:
-1. **Responsive Hero Banner:**
-   - A clean, copyright-free anime/cyberpunk aesthetic image URL (e.g. verified `images.unsplash.com` free photo — **never** `plus.unsplash.com` or watermarked stock).
-   - Paired with an automatic **CSS gradient + inline SVG fallback** inside the `.hero-banner` wrapper, triggered via `onerror="this.parentElement.classList.add('img-failed'); this.remove();"` so broken links never leave empty boxes.
-   - Always include meaningful `alt` text and `loading="eager" fetchpriority="high"` on the post hero image (`loading="lazy"` on index thumbnails).
+1. **Unique Post Thumbnail & Hero Banner (`assets/thumbs/<slug>.svg`):**
+   - Every post MUST have its **own distinct 1280×720 editorial thumbnail** stored under `assets/thumbs/` (or verified copyright-free aesthetic image — never repeated generic thumbnails, never `plus.unsplash.com`, never watermarked stock).
+   - Wired into the homepage card, post `.hero-banner`, `og:image`, and Related Guides cards, with an automatic CSS gradient fallback triggered via `onerror="this.parentElement.classList.add('img-failed'); this.remove();"`.
+   - Always include meaningful `alt` text and `loading="eager" fetchpriority="high"` on the post hero image (`loading="lazy"` on index/related thumbnails).
 2. **Responsive 16:9 YouTube `<iframe>` Embed:**
    - Embed an **official trailer, teaser, or verified related video** using `https://www.youtube.com/embed/<VIDEO_ID>` (or `youtube-nocookie.com/embed/<VIDEO_ID>`) inside `.video-embed`.
    - Include `title`, `allow`, `allowfullscreen`, and `loading="lazy"`.

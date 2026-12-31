@@ -7,6 +7,22 @@
 
 ---
 
+## Log Entry #005 — 2026-12-31
+
+- **Date:** 2026-12-31
+- **Published Post Title:** Best Anime T-Shirts, Figures & Posters in India (Under ₹999 Guide)
+- **Category:** Merch (High-Buyer-Intent Affiliate Guide)
+- **File Path:** `posts/best-anime-tshirts-figures-posters-india.html`
+- **Live Link:** https://zoravarsingh31-sys.github.io/animekatha/posts/best-anime-tshirts-figures-posters-india.html
+- **Target Keywords:** `best anime tshirts India under 999`, `anime action figures India`, `anime wall posters framed`, `Amazon India anime merch`, `Flipkart anime tshirt`
+- **Media Added:**
+  - **Unique Thumbnail:** `assets/thumbs/best-anime-merch-india.svg` (1280×720)
+  - **YouTube 16:9 Embed:** `https://www.youtube.com/embed/W7qhh0k-SI0` (*2027 Winter Anime Season Trailer | Crunchyroll*)
+  - **Merch Product Photos:** `aot-tshirt.jpg`, `aot-figure.jpg`, `aot-poster.jpg` + click-tracking
+- **Status:** Live on GitHub Pages | All 4 Categories Now Active | Sitemap & RSS Updated
+
+---
+
 ## Log Entry #004 — 2026-12-31
 
 - **Date:** 2026-12-31
