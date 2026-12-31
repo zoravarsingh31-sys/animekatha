@@ -1,0 +1,844 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:thr="http://purl.org/syndication/thread/1.0" xmlns:gd="http://schemas.google.com/g/2005" xmlns:openSearch="http://a9.com/-/spec/opensearchrss/1.0/">
+  <id>tag:blogger.com,1999:blog-1</id>
+  <updated>2026-12-31T10:30:00.000+05:30</updated>
+  <title type="text">AnimeKatha</title>
+  <subtitle type="text">Har Anime Ki Kahani, Sahi Sequence Aur Guides</subtitle>
+  <author>
+    <name>AnimeKatha</name>
+  </author>
+  <entry>
+    <id>tag:blogger.com,1999:blog-1.post-1001</id>
+    <published>2026-12-31T09:30:00.000+05:30</published>
+    <updated>2026-12-31T09:30:00.000+05:30</updated>
+    <category scheme="http://schemas.google.com/g/2005#kind" term="http://schemas.google.com/blogger/2008/kind#post"/>
+    <category scheme="http://www.blogger.com/atom/ns#" term="Watch Orders"/>
+    <category scheme="http://www.blogger.com/atom/ns#" term="Attack on Titan"/>
+    <category scheme="http://www.blogger.com/atom/ns#" term="Hinglish"/>
+    <title type="text">Attack on Titan Watch Order 2026: Complete Sahi Sequence (Seasons, OVAs &amp; The Last Attack)</title>
+    <content type="html">&lt;figure class="hero-banner" aria-label="Attack on Titan Watch Order Hero Banner"&gt;
+        &lt;svg class="hero-fallback-svg" viewBox="0 0 1200 675" preserveAspectRatio="xMidYMid slice" aria-hidden="true"&gt;
+          &lt;defs&gt;
+            &lt;linearGradient id="aot-hero-bg" x1="0" y1="0" x2="1" y2="1"&gt;
+              &lt;stop offset="0%" stop-color="#2c0717"/&gt;
+              &lt;stop offset="48%" stop-color="#140c29"/&gt;
+              &lt;stop offset="100%" stop-color="#07070d"/&gt;
+            &lt;/linearGradient&gt;
+            &lt;linearGradient id="aot-slash" x1="0" y1="1" x2="1" y2="0"&gt;
+              &lt;stop offset="0%" stop-color="#ff2e55" stop-opacity="0.85"/&gt;
+              &lt;stop offset="100%" stop-color="#a855f7" stop-opacity="0.08"/&gt;
+            &lt;/linearGradient&gt;
+          &lt;/defs&gt;
+          &lt;rect width="1200" height="675" fill="url(#aot-hero-bg)"/&gt;
+          &lt;polygon points="180,675 820,0 960,0 320,675" fill="url(#aot-slash)" opacity="0.22"/&gt;
+          &lt;circle cx="960" cy="180" r="220" fill="#a855f7" opacity="0.16"/&gt;
+          &lt;circle cx="240" cy="520" r="180" fill="#ff2e55" opacity="0.18"/&gt;
+          &lt;text x="72" y="365" font-family="sans-serif" font-size="92" font-weight="800" fill="#ffffff" opacity="0.09" letter-spacing="6"&gt;ANIMEKATHA&lt;/text&gt;
+        &lt;/svg&gt;
+        &lt;img
+          src="https://images.unsplash.com/photo-1563089145-599997674d42?fm=jpg&amp;amp;q=80&amp;amp;w=1600&amp;amp;auto=format&amp;amp;fit=crop"
+          alt="Moody neon crimson and purple cyberpunk aesthetic wallpaper banner for Attack on Titan Watch Order guide"
+          loading="eager"
+          fetchpriority="high"
+          data-fallback
+          onerror="this.parentElement.classList.add('img-failed'); this.remove();"
+        &gt;
+        &lt;div class="hero-media-scrim"&gt;&lt;/div&gt;
+        &lt;figcaption class="hero-banner-caption"&gt;
+          &lt;span class="hero-banner-label"&gt;Attack on Titan (Shingeki no Kyojin) &amp;bull; 89 Main Episodes + 8 OADs&lt;/span&gt;
+          &lt;span class="tag"&gt;Complete Guide&lt;/span&gt;
+        &lt;/figcaption&gt;
+      &lt;/figure&gt;
+
+&lt;div class="callout"&gt;
+          &lt;strong&gt;TL;DR (10-Second Answer):&lt;/strong&gt; Agar aap first-time viewer ho, toh seedha &lt;strong&gt;Release Order&lt;/strong&gt; follow karo: &lt;code&gt;Season 1 &amp;rarr; Season 2 &amp;rarr; Season 3 (Part 1 &amp;amp; 2) &amp;rarr; Final Season (Part 1 &amp;amp; 2) &amp;rarr; Final Chapters Special 1 &amp;amp; 2&lt;/code&gt; (ya dono Specials ki jagah seedha &lt;em&gt;The Last Attack&lt;/em&gt; movie). Main series mein &lt;strong&gt;0% filler&lt;/strong&gt; hai!
+        &lt;/div&gt;
+
+        &lt;h2 id="quick-summary"&gt;1. Quick Summary Table (Complete Episode Map)&lt;/h2&gt;
+        &lt;p&gt;Har season, OAD, aur finale special ka exact episode range aur priority neeche table mein ek hi jagah dekh lo:&lt;/p&gt;
+
+        &lt;div class="summary-table-wrap"&gt;
+          &lt;table class="summary-table"&gt;
+            &lt;thead&gt;
+              &lt;tr&gt;
+                &lt;th&gt;Step&lt;/th&gt;
+                &lt;th&gt;Title / Season&lt;/th&gt;
+                &lt;th&gt;Episodes&lt;/th&gt;
+                &lt;th&gt;Count&lt;/th&gt;
+                &lt;th&gt;Priority&lt;/th&gt;
+              &lt;/tr&gt;
+            &lt;/thead&gt;
+            &lt;tbody&gt;
+              &lt;tr&gt;
+                &lt;td&gt;01&lt;/td&gt;
+                &lt;td&gt;&lt;strong&gt;Attack on Titan Season 1&lt;/strong&gt;&lt;/td&gt;
+                &lt;td&gt;Ep 1 &amp;ndash; 25&lt;/td&gt;
+                &lt;td&gt;25&lt;/td&gt;
+                &lt;td&gt;&lt;span class="status-canon"&gt;MUST WATCH&lt;/span&gt;&lt;/td&gt;
+              &lt;/tr&gt;
+              &lt;tr&gt;
+                &lt;td&gt;02&lt;/td&gt;
+                &lt;td&gt;&lt;em&gt;Bonus: OADs #1&amp;ndash;#5&lt;/em&gt; (Ilse's Notebook, No Regrets, etc.)&lt;/td&gt;
+                &lt;td&gt;OAD 1 &amp;ndash; 5&lt;/td&gt;
+                &lt;td&gt;5&lt;/td&gt;
+                &lt;td&gt;&lt;span class="status-optional"&gt;RECOMMENDED&lt;/span&gt;&lt;/td&gt;
+              &lt;/tr&gt;
+              &lt;tr&gt;
+                &lt;td&gt;03&lt;/td&gt;
+                &lt;td&gt;&lt;strong&gt;Attack on Titan Season 2&lt;/strong&gt;&lt;/td&gt;
+                &lt;td&gt;Ep 26 &amp;ndash; 37&lt;/td&gt;
+                &lt;td&gt;12&lt;/td&gt;
+                &lt;td&gt;&lt;span class="status-canon"&gt;MUST WATCH&lt;/span&gt;&lt;/td&gt;
+              &lt;/tr&gt;
+              &lt;tr&gt;
+                &lt;td&gt;04&lt;/td&gt;
+                &lt;td&gt;&lt;em&gt;Bonus: OADs #6&amp;ndash;#7&lt;/em&gt; (Lost Girls: Wall Sina, Goodbye)&lt;/td&gt;
+                &lt;td&gt;OAD 6 &amp;ndash; 7&lt;/td&gt;
+                &lt;td&gt;2&lt;/td&gt;
+                &lt;td&gt;&lt;span class="status-optional"&gt;OPTIONAL&lt;/span&gt;&lt;/td&gt;
+              &lt;/tr&gt;
+              &lt;tr&gt;
+                &lt;td&gt;05&lt;/td&gt;
+                &lt;td&gt;&lt;strong&gt;Season 3, Part 1&lt;/strong&gt; (Royal Government)&lt;/td&gt;
+                &lt;td&gt;Ep 38 &amp;ndash; 49&lt;/td&gt;
+                &lt;td&gt;12&lt;/td&gt;
+                &lt;td&gt;&lt;span class="status-canon"&gt;MUST WATCH&lt;/span&gt;&lt;/td&gt;
+              &lt;/tr&gt;
+              &lt;tr&gt;
+                &lt;td&gt;06&lt;/td&gt;
+                &lt;td&gt;&lt;em&gt;Bonus: OAD #8&lt;/em&gt; (Lost Girls: Lost in the Cruel World)&lt;/td&gt;
+                &lt;td&gt;OAD 8&lt;/td&gt;
+                &lt;td&gt;1&lt;/td&gt;
+                &lt;td&gt;&lt;span class="status-optional"&gt;OPTIONAL&lt;/span&gt;&lt;/td&gt;
+              &lt;/tr&gt;
+              &lt;tr&gt;
+                &lt;td&gt;07&lt;/td&gt;
+                &lt;td&gt;&lt;strong&gt;Season 3, Part 2&lt;/strong&gt; (Return to Shiganshina)&lt;/td&gt;
+                &lt;td&gt;Ep 50 &amp;ndash; 59&lt;/td&gt;
+                &lt;td&gt;10&lt;/td&gt;
+                &lt;td&gt;&lt;span class="status-canon"&gt;MUST WATCH&lt;/span&gt;&lt;/td&gt;
+              &lt;/tr&gt;
+              &lt;tr&gt;
+                &lt;td&gt;08&lt;/td&gt;
+                &lt;td&gt;&lt;strong&gt;Final Season (S4), Part 1&lt;/strong&gt;&lt;/td&gt;
+                &lt;td&gt;Ep 60 &amp;ndash; 75&lt;/td&gt;
+                &lt;td&gt;16&lt;/td&gt;
+                &lt;td&gt;&lt;span class="status-canon"&gt;MUST WATCH&lt;/span&gt;&lt;/td&gt;
+              &lt;/tr&gt;
+              &lt;tr&gt;
+                &lt;td&gt;09&lt;/td&gt;
+                &lt;td&gt;&lt;strong&gt;Final Season (S4), Part 2&lt;/strong&gt;&lt;/td&gt;
+                &lt;td&gt;Ep 76 &amp;ndash; 87&lt;/td&gt;
+                &lt;td&gt;12&lt;/td&gt;
+                &lt;td&gt;&lt;span class="status-canon"&gt;MUST WATCH&lt;/span&gt;&lt;/td&gt;
+              &lt;/tr&gt;
+              &lt;tr&gt;
+                &lt;td&gt;10&lt;/td&gt;
+                &lt;td&gt;&lt;strong&gt;Final Chapters Special 1 &amp;amp; Special 2&lt;/strong&gt;&lt;br&gt;&lt;small&gt;OR &lt;em&gt;Attack on Titan: The Last Attack&lt;/em&gt; (Movie)&lt;/small&gt;&lt;/td&gt;
+                &lt;td&gt;Ep 88 &amp;ndash; 89&lt;br&gt;&lt;small&gt;(2 Specials / 1 Film)&lt;/small&gt;&lt;/td&gt;
+                &lt;td&gt;2&lt;/td&gt;
+                &lt;td&gt;&lt;span class="status-canon"&gt;FINALE&lt;/span&gt;&lt;/td&gt;
+              &lt;/tr&gt;
+            &lt;/tbody&gt;
+          &lt;/table&gt;
+        &lt;/div&gt;
+
+        &lt;!-- Auto-Media (b): Responsive 16:9 YouTube Trailer Embed --&gt;
+        &lt;section class="video-section" id="official-trailer" aria-label="Official Attack on Titan Trailer"&gt;
+          &lt;h2&gt;2. Official Trailer: Attack on Titan &amp;mdash; The Last Attack&lt;/h2&gt;
+          &lt;p&gt;Hype feel karne ke liye neeche Crunchyroll ka official theatrical trailer check karo. &lt;em&gt;(Mild endgame visuals — agar bilkul blank jaana hai toh trailer skip karke seedha watch order follow karein.)&lt;/em&gt;&lt;/p&gt;
+          &lt;div class="video-embed"&gt;
+            &lt;iframe
+              src="https://www.youtube.com/embed/3xNH23QkNpk"
+              title="Attack on Titan: THE LAST ATTACK | Official Trailer (Crunchyroll)"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerpolicy="strict-origin-when-cross-origin"
+              allowfullscreen
+              loading="lazy"&gt;
+            &lt;/iframe&gt;
+          &lt;/div&gt;
+          &lt;p class="video-caption"&gt;Source: Official Crunchyroll YouTube Channel &amp;bull; Attack on Titan: THE LAST ATTACK Trailer&lt;/p&gt;
+        &lt;/section&gt;
+
+        &lt;h2 id="release-order"&gt;3. Sabse Aasan Watch Order (Release Order &amp;mdash; First-Time Viewers Ke Liye Best)&lt;/h2&gt;
+        &lt;p&gt;Attack on Titan ki kahani ek mystery thriller ki tarah banayi gayi hai. Har season purane clues ko payoff karta hai. Isliye &lt;strong&gt;first-time watchers&lt;/strong&gt; ke liye studio ka original release sequence hi best hai — isse koi bhi twist spoil nahi hota.&lt;/p&gt;
+
+        &lt;ol class="order-list"&gt;
+          &lt;li class="order-step"&gt;
+            &lt;span class="order-num"&gt;01&lt;/span&gt;
+            &lt;div&gt;
+              &lt;h3&gt;Attack on Titan Season 1 (Episodes 1&amp;ndash;25)&lt;/h3&gt;
+              &lt;p&gt;WIT Studio ka iconic start — Wall Maria ka girna, Eren, Mikasa aur Armin ka Scout Regiment join karna, aur pehli baar Titans ke khauf ka experience.&lt;/p&gt;
+            &lt;/div&gt;
+          &lt;/li&gt;
+          &lt;li class="order-step"&gt;
+            &lt;span class="order-num"&gt;02&lt;/span&gt;
+            &lt;div&gt;
+              &lt;h3&gt;Attack on Titan Season 2 (Episodes 26&amp;ndash;37)&lt;/h3&gt;
+              &lt;p&gt;Sirf 12 episodes, lekin nonstop pacing. Yahan se show ki asli mystery aur twists start hote hain jo poore fandom ko shock kar dete hain.&lt;/p&gt;
+            &lt;/div&gt;
+          &lt;/li&gt;
+          &lt;li class="order-step"&gt;
+            &lt;span class="order-num"&gt;03&lt;/span&gt;
+            &lt;div&gt;
+              &lt;h3&gt;Attack on Titan Season 3: Part 1 &amp;amp; Part 2 (Episodes 38&amp;ndash;59)&lt;/h3&gt;
+              &lt;p&gt;Part 1 (Ep 38&amp;ndash;49) politics aur human conflict par focus karta hai. Part 2 (Ep 50&amp;ndash;59) anime history ke highest-rated arcs mein se ek hai — Shiganshina return aur basement reveal.&lt;/p&gt;
+            &lt;/div&gt;
+          &lt;/li&gt;
+          &lt;li class="order-step"&gt;
+            &lt;span class="order-num"&gt;04&lt;/span&gt;
+            &lt;div&gt;
+              &lt;h3&gt;Attack on Titan Final Season: Part 1 &amp;amp; Part 2 (Episodes 60&amp;ndash;87)&lt;/h3&gt;
+              &lt;p&gt;MAPPA studio ke takeover ke saath tone bilkul dark, mature, aur intense ho jata hai. Marley war se lekar world-changing finale arc tak ka safar.&lt;/p&gt;
+            &lt;/div&gt;
+          &lt;/li&gt;
+          &lt;li class="order-step"&gt;
+            &lt;span class="order-num"&gt;05&lt;/span&gt;
+            &lt;div&gt;
+              &lt;h3&gt;Final Chapters Special 1 &amp;amp; 2 (Ep 88&amp;ndash;89) ya The Last Attack Movie&lt;/h3&gt;
+              &lt;p&gt;Series ka epic emotional climax. Dono Specials milkar feature-length finale banate hain — ya aap inka re-edited movie version &lt;em&gt;The Last Attack&lt;/em&gt; dekh sakte ho.&lt;/p&gt;
+            &lt;/div&gt;
+          &lt;/li&gt;
+        &lt;/ol&gt;
+
+        &lt;!-- AdSense Slot 2: In-Article --&gt;
+        &lt;div class="ad-slot ad-slot-rect" role="region" aria-label="Advertisement placeholder"&gt;
+          &lt;span class="ad-slot-label"&gt;Advertisement&lt;/span&gt;
+          &lt;span class="ad-slot-note"&gt;AdSense In-Article Responsive Ad Slot&lt;/span&gt;
+        &lt;/div&gt;
+
+        &lt;h2 id="ova-guide"&gt;4. All 8 OAD / OVAs: Kaunse Must-Watch Hain?&lt;/h2&gt;
+        &lt;p&gt;Main series ke alawa Attack on Titan ke &lt;strong&gt;8 OAD (Original Animation DVD / OVA)&lt;/strong&gt; episodes aaye hain. Yeh bilkul mandatory nahi hain, par Levi, Hange, Annie, aur Mikasa ke fans ke liye goldmine hain:&lt;/p&gt;
+        &lt;ul&gt;
+          &lt;li&gt;&lt;strong&gt;OAD #1 &amp;mdash; Ilse's Notebook (MUST WATCH):&lt;/strong&gt; Hange ki Titan research aur Scout Regiment ki ek creepy expedition — main plot ke liye kaafi intriguing clue deta hai.&lt;/li&gt;
+          &lt;li&gt;&lt;strong&gt;OAD #2 &amp;mdash; The Sudden Visitor (Fun / Comedy):&lt;/strong&gt; Jean aur Sasha ke beech cooking competition. Heavy story ke beech mast light-hearted break!&lt;/li&gt;
+          &lt;li&gt;&lt;strong&gt;OAD #3 &amp;mdash; Distress (Optional):&lt;/strong&gt; 104th Cadet Corps ka training mission. Character chemistry pasand ho toh dekho.&lt;/li&gt;
+          &lt;li&gt;&lt;strong&gt;OAD #4 &amp;amp; #5 &amp;mdash; No Regrets: Part 1 &amp;amp; Part 2 (HIGHLY RECOMMENDED):&lt;/strong&gt; Captain Levi ka dark backstory — underground city se Scout Regiment tak ka safar aur Erwin Smith se pehli mulakat. &lt;em&gt;Levi fans bilkul miss mat karna!&lt;/em&gt;&lt;/li&gt;
+          &lt;li&gt;&lt;strong&gt;OAD #6 &amp;amp; #7 &amp;mdash; Lost Girls: Wall Sina, Goodbye Part 1 &amp;amp; 2:&lt;/strong&gt; Annie Leonhart par centered detective-style side story. Season 1 ke baad dekhne mein kaafi mazaa aata hai.&lt;/li&gt;
+          &lt;li&gt;&lt;strong&gt;OAD #8 &amp;mdash; Lost Girls: Lost in the Cruel World:&lt;/strong&gt; Mikasa ka ek emotional alternate-perspective flashback episode.&lt;/li&gt;
+        &lt;/ul&gt;
+
+        &lt;h2 id="chronological-order"&gt;5. Chronological Order (Rewatch Karne Walon Ke Liye)&lt;/h2&gt;
+        &lt;p&gt;Agar aap series ko &lt;strong&gt;dubara (rewatch)&lt;/strong&gt; kar rahe ho aur poori kahani exact timeline sequence mein experience karna chahte ho, toh yeh order follow karein:&lt;/p&gt;
+        &lt;ol&gt;
+          &lt;li&gt;&lt;strong&gt;No Regrets Part 1 &amp;amp; 2&lt;/strong&gt; (OAD #4&amp;ndash;#5 &amp;mdash; Levi prequel)&lt;/li&gt;
+          &lt;li&gt;&lt;strong&gt;Season 1: Episodes 1&amp;ndash;3&lt;/strong&gt;&lt;/li&gt;
+          &lt;li&gt;&lt;strong&gt;Distress&lt;/strong&gt; (OAD #3), &lt;strong&gt;The Sudden Visitor&lt;/strong&gt; (OAD #2), &amp;amp; &lt;strong&gt;Ilse's Notebook&lt;/strong&gt; (OAD #1)&lt;/li&gt;
+          &lt;li&gt;&lt;strong&gt;Season 1: Episodes 4&amp;ndash;16&lt;/strong&gt;&lt;/li&gt;
+          &lt;li&gt;&lt;strong&gt;Lost Girls: Wall Sina, Goodbye Part 1 &amp;amp; 2&lt;/strong&gt; (OAD #6&amp;ndash;#7)&lt;/li&gt;
+          &lt;li&gt;&lt;strong&gt;Season 1: Episodes 17&amp;ndash;25&lt;/strong&gt;&lt;/li&gt;
+          &lt;li&gt;&lt;strong&gt;Season 2: Episodes 26&amp;ndash;37&lt;/strong&gt;&lt;/li&gt;
+          &lt;li&gt;&lt;strong&gt;Season 3, Part 1: Episodes 38&amp;ndash;49&lt;/strong&gt;&lt;/li&gt;
+          &lt;li&gt;&lt;strong&gt;Lost Girls: Lost in the Cruel World&lt;/strong&gt; (OAD #8)&lt;/li&gt;
+          &lt;li&gt;&lt;strong&gt;Season 3, Part 2: Episodes 50&amp;ndash;59&lt;/strong&gt; &lt;em&gt;(Note: Ep 56&amp;ndash;57 flashbacks purane decades ke hain)&lt;/em&gt;&lt;/li&gt;
+          &lt;li&gt;&lt;strong&gt;Final Season Part 1 &amp;amp; Part 2: Episodes 60&amp;ndash;87&lt;/strong&gt;&lt;/li&gt;
+          &lt;li&gt;&lt;strong&gt;Final Chapters Special 1 &amp;amp; 2 (Ep 88&amp;ndash;89)&lt;/strong&gt; OR &lt;strong&gt;The Last Attack Movie&lt;/strong&gt;&lt;/li&gt;
+        &lt;/ol&gt;
+
+        &lt;h2 id="movie-vs-specials"&gt;6. Final Chapters Specials vs "The Last Attack" Movie: Kya Dekhein?&lt;/h2&gt;
+        &lt;p&gt;Bahut saare fans poochte hain ki kya &lt;em&gt;Attack on Titan: The Last Attack&lt;/em&gt; koi naya sequel hai? Seedha jawab hai: &lt;strong&gt;Nahi.&lt;/strong&gt;&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;The Last Attack&lt;/strong&gt; asal mein Final Chapters Special 1 aur Special 2 ko jodkar banayi gayi ek &lt;strong&gt;re-edited theatrical compilation movie&lt;/strong&gt; hai — better sound design aur refined animation tweaks ke saath. Agar aapko theatre-style continuous binge pasand hai toh movie dekhein, warna Episodes 88 &amp;amp; 89 (Specials 1 &amp;amp; 2) bhi exact wahi complete ending dete hain.&lt;/p&gt;
+
+        &lt;div class="callout callout-purple"&gt;
+          &lt;strong&gt;Recap Movies Skip Kar Sakte Ho:&lt;/strong&gt; &lt;em&gt;Crimson Bow and Arrow&lt;/em&gt;, &lt;em&gt;Wings of Freedom&lt;/em&gt;, aur &lt;em&gt;Roar of Awakening&lt;/em&gt; purane seasons ke recap films hain. Full series dekh rahe ho toh inhe skip kar dena.
+        &lt;/div&gt;
+
+        &lt;h2 id="india-streaming"&gt;7. India Mein Kahan Dekhein &amp;amp; Filler List Reality Check&lt;/h2&gt;
+        &lt;ul&gt;
+          &lt;li&gt;&lt;strong&gt;Filler Episodes:&lt;/strong&gt; &lt;strong&gt;Zero (0%).&lt;/strong&gt; Attack on Titan mein Naruto ya Bleach jaise filler arcs nahi hain. Main series ke 89 episodes pure canon story hain.&lt;/li&gt;
+          &lt;li&gt;&lt;strong&gt;Legal Streaming in India:&lt;/strong&gt; Main TV series &lt;strong&gt;Crunchyroll India&lt;/strong&gt; par officially available hai (dub/sub availability region ke hisaab se check karein). Select regions mein OAD episodes Crunchyroll aur Amazon Prime Video listings par bhi milte hain.&lt;/li&gt;
+          &lt;li&gt;&lt;strong&gt;Total Binge Time:&lt;/strong&gt; Ek standard episode ~24 min ka hota hai. Main 87 episodes + 2 extended specials milkar lagbhag &lt;strong&gt;37&amp;ndash;38 ghante&lt;/strong&gt; ka epic weekend marathon banta hai.&lt;/li&gt;
+        &lt;/ul&gt;
+
+        &lt;!-- Reusable Affiliate Merch Box --&gt;
+        &lt;section class="merch-box" id="merch-box" aria-label="Recommended Attack on Titan merchandise"&gt;
+          &lt;div class="merch-header"&gt;
+            &lt;div&gt;
+              &lt;span class="tag tag-gold"&gt;Merch Picks&lt;/span&gt;
+              &lt;h3&gt;Best Attack on Titan Merch in India&lt;/h3&gt;
+            &lt;/div&gt;
+            &lt;span class="merch-disclosure"&gt;Affiliate Links &amp;bull; rel="nofollow sponsored"&lt;/span&gt;
+          &lt;/div&gt;
+          &lt;div class="merch-grid"&gt;
+            &lt;div class="merch-item"&gt;
+              &lt;a href="https://www.amazon.in/s?k=attack+on+titan+oversized+tshirt" class="merch-thumb" target="_blank" rel="nofollow sponsored noopener" data-merch-item="aot-wings-tshirt" data-store="amazon" aria-label="View Attack on Titan Oversized T-Shirt on Amazon India"&gt;
+                &lt;img src="https://zoravarsingh31-sys.github.io/animekatha/assets/merch/aot-tshirt.jpg" alt="Black oversized anime t-shirt with minimalist winged emblem" loading="lazy"&gt;
+                &lt;span class="merch-type-badge"&gt;T-Shirt&lt;/span&gt;
+              &lt;/a&gt;
+              &lt;h4&gt;Survey Corps Wings Oversized T-Shirt&lt;/h4&gt;
+              &lt;p&gt;Heavyweight dark aesthetic cotton tee with minimal winged emblem — daily wear aur anime meetups ke liye bestseller pick.&lt;/p&gt;
+              &lt;span class="merch-price"&gt;Est. &amp;#8377;499 &amp;ndash; &amp;#8377;999&lt;/span&gt;
+              &lt;div class="merch-actions"&gt;
+                &lt;a href="https://www.amazon.in/s?k=attack+on+titan+oversized+tshirt" class="btn btn-amazon" target="_blank" rel="nofollow sponsored noopener" data-merch-item="aot-wings-tshirt" data-store="amazon"&gt;Amazon IN&lt;/a&gt;
+                &lt;a href="https://www.flipkart.com/search?q=attack+on+titan+tshirt" class="btn btn-flipkart" target="_blank" rel="nofollow sponsored noopener" data-merch-item="aot-wings-tshirt" data-store="flipkart"&gt;Flipkart&lt;/a&gt;
+              &lt;/div&gt;
+            &lt;/div&gt;
+            &lt;div class="merch-item"&gt;
+              &lt;a href="https://www.amazon.in/s?k=levi+ackerman+action+figure" class="merch-thumb" target="_blank" rel="nofollow sponsored noopener" data-merch-item="aot-levi-figure" data-store="amazon" aria-label="View Levi Ackerman Action Figure on Amazon India"&gt;
+                &lt;img src="https://zoravarsingh31-sys.github.io/animekatha/assets/merch/aot-figure.jpg" alt="Stylized anime scout warrior collectible action figure with dual blades on dark desk shelf" loading="lazy"&gt;
+                &lt;span class="merch-type-badge"&gt;Figure&lt;/span&gt;
+              &lt;/a&gt;
+              &lt;h4&gt;Levi Ackerman Collectible Figure&lt;/h4&gt;
+              &lt;p&gt;Compact desk action figure — laptop setup, gaming PC, ya anime shelf par instant upgrade dene ke liye.&lt;/p&gt;
+              &lt;span class="merch-price"&gt;Est. &amp;#8377;499 &amp;ndash; &amp;#8377;1,999&lt;/span&gt;
+              &lt;div class="merch-actions"&gt;
+                &lt;a href="https://www.amazon.in/s?k=levi+ackerman+action+figure" class="btn btn-amazon" target="_blank" rel="nofollow sponsored noopener" data-merch-item="aot-levi-figure" data-store="amazon"&gt;Amazon IN&lt;/a&gt;
+                &lt;a href="https://www.flipkart.com/search?q=levi+ackerman+action+figure" class="btn btn-flipkart" target="_blank" rel="nofollow sponsored noopener" data-merch-item="aot-levi-figure" data-store="flipkart"&gt;Flipkart&lt;/a&gt;
+              &lt;/div&gt;
+            &lt;/div&gt;
+            &lt;div class="merch-item"&gt;
+              &lt;a href="https://www.amazon.in/s?k=attack+on+titan+wall+poster+framed" class="merch-thumb" target="_blank" rel="nofollow sponsored noopener" data-merch-item="aot-wall-poster" data-store="amazon" aria-label="View Attack on Titan Framed Wall Poster on Amazon India"&gt;
+                &lt;img src="https://zoravarsingh31-sys.github.io/animekatha/assets/merch/aot-poster.jpg" alt="Matte-black framed dark crimson fortress anime wall poster above desk" loading="lazy"&gt;
+                &lt;span class="merch-type-badge"&gt;Poster&lt;/span&gt;
+              &lt;/a&gt;
+              &lt;h4&gt;Titan Wall Framed Poster (A3 / Matte)&lt;/h4&gt;
+              &lt;p&gt;Dramatic crimson sky fortress art print — bedroom ya gaming setup wall ke liye clean matte finish poster.&lt;/p&gt;
+              &lt;span class="merch-price"&gt;Est. &amp;#8377;199 &amp;ndash; &amp;#8377;699&lt;/span&gt;
+              &lt;div class="merch-actions"&gt;
+                &lt;a href="https://www.amazon.in/s?k=attack+on+titan+wall+poster+framed" class="btn btn-amazon" target="_blank" rel="nofollow sponsored noopener" data-merch-item="aot-wall-poster" data-store="amazon"&gt;Amazon IN&lt;/a&gt;
+                &lt;a href="https://www.flipkart.com/search?q=attack+on+titan+poster" class="btn btn-flipkart" target="_blank" rel="nofollow sponsored noopener" data-merch-item="aot-wall-poster" data-store="flipkart"&gt;Flipkart&lt;/a&gt;
+              &lt;/div&gt;
+            &lt;/div&gt;
+          &lt;/div&gt;
+          &lt;p class="merch-disclosure" style="margin: 12px 0 0;"&gt;Disclosure: Yeh affiliate links hain — agar aap khareedte hain toh AnimeKatha ko chhota commission milta hai bina aapka price badhaye. Details: &lt;a href="/p/disclaimer.html"&gt;Disclaimer&lt;/a&gt;.&lt;/p&gt;
+        &lt;/section&gt;
+
+        &lt;!-- FAQ Section --&gt;
+        &lt;h2 id="faqs"&gt;8. FAQs &amp;mdash; Indian Anime Fans Ke Common Sawaal&lt;/h2&gt;
+        &lt;div class="faq-list"&gt;
+          &lt;details class="faq-item" open&gt;
+            &lt;summary&gt;Attack on Titan mein total kitne episodes hain?&lt;/summary&gt;
+            &lt;div class="faq-answer"&gt;
+              &lt;p&gt;Main story mein &lt;strong&gt;87 standard episodes&lt;/strong&gt; plus &lt;strong&gt;2 Final Chapters Specials&lt;/strong&gt; (Episodes 88 aur 89) hain — total 89 main entries. Iske alawa 8 optional OAD/OVA bonus episodes hain.&lt;/p&gt;
+            &lt;/div&gt;
+          &lt;/details&gt;
+          &lt;details class="faq-item"&gt;
+            &lt;summary&gt;Kya Attack on Titan mein koi filler episodes hain?&lt;/summary&gt;
+            &lt;div class="faq-answer"&gt;
+              &lt;p&gt;Bilkul nahi! Attack on Titan ki main series mein &lt;strong&gt;0% filler&lt;/strong&gt; hai. Har episode plot aur character arc ko aage badhata hai, isliye kuch bhi skip mat karo.&lt;/p&gt;
+            &lt;/div&gt;
+          &lt;/details&gt;
+          &lt;details class="faq-item"&gt;
+            &lt;summary&gt;Kya Attack on Titan: The Last Attack movie dekhna zaroori hai?&lt;/summary&gt;
+            &lt;div class="faq-answer"&gt;
+              &lt;p&gt;Nahi, agar aapne Final Chapters Special 1 aur Special 2 dekh liye hain toh story complete hai. &lt;em&gt;The Last Attack&lt;/em&gt; un dono specials ka re-edited movie version hai.&lt;/p&gt;
+            &lt;/div&gt;
+          &lt;/details&gt;
+          &lt;details class="faq-item"&gt;
+            &lt;summary&gt;Pehli baar dekhne walon ke liye best order kaunsa hai — Release ya Chronological?&lt;/summary&gt;
+            &lt;div class="faq-answer"&gt;
+              &lt;p&gt;Hamesha &lt;strong&gt;Release Order&lt;/strong&gt; se shuru karein. Chronological order sirf rewatch ke liye better hai kyunki beech mein kuch OVAs main reveal se pehle characters ko alag light mein dikha dete hain.&lt;/p&gt;
+            &lt;/div&gt;
+          &lt;/details&gt;
+          &lt;details class="faq-item"&gt;
+            &lt;summary&gt;Kya Attack on Titan Hindi dub mein available hai?&lt;/summary&gt;
+            &lt;div class="faq-answer"&gt;
+              &lt;p&gt;Audio/dub availability OTT licensing par depend karti hai. Best experience aur original voice acting ke liye Japanese audio with English subtitles sabse popular hai; latest Hindi/English dub options ke liye official Crunchyroll India page check karein.&lt;/p&gt;
+            &lt;/div&gt;
+          &lt;/details&gt;
+        &lt;/div&gt;
+
+        &lt;!-- AdSense Slot 3: Post End --&gt;
+        &lt;div class="ad-slot" role="region" aria-label="Advertisement placeholder"&gt;
+          &lt;span class="ad-slot-label"&gt;Advertisement&lt;/span&gt;
+          &lt;span class="ad-slot-note"&gt;AdSense Post-Content Responsive Ad Slot&lt;/span&gt;
+        &lt;/div&gt;
+
+        &lt;div class="callout"&gt;
+          &lt;strong&gt;Agla Guide Kaunsa Chahiye?&lt;/strong&gt; Agar aap Fate, Jujutsu Kaisen, Bleach, ya One Piece (no filler) ka sahi watch order chahte ho, toh &lt;a href="/p/contact.html"&gt;Contact page&lt;/a&gt; par batao — ya homepage par daily updates check karo!
+          &lt;br&gt;&lt;br&gt;
+          &lt;a href="/" class="btn btn-primary" style="text-decoration:none;color:#fff;"&gt;&amp;larr; Back to AnimeKatha Home&lt;/a&gt;
+        &lt;/div&gt;
+      </content>
+    <author>
+      <name>AnimeKatha</name>
+    </author>
+  </entry>
+  <entry>
+    <id>tag:blogger.com,1999:blog-1.post-1002</id>
+    <published>2026-12-31T10:30:00.000+05:30</published>
+    <updated>2026-12-31T10:30:00.000+05:30</updated>
+    <category scheme="http://schemas.google.com/g/2005#kind" term="http://schemas.google.com/blogger/2008/kind#post"/>
+    <category scheme="http://www.blogger.com/atom/ns#" term="Power Guides"/>
+    <category scheme="http://www.blogger.com/atom/ns#" term="Jujutsu Kaisen"/>
+    <category scheme="http://www.blogger.com/atom/ns#" term="Hinglish"/>
+    <title type="text">Jujutsu Kaisen Domain Expansion Explained: Gojo, Sukuna, Yuta &amp; Top 12+</title>
+    <content type="html">&lt;figure class="hero-banner" aria-label="Jujutsu Kaisen Domain Expansion Hero Banner"&gt;
+        &lt;svg class="hero-fallback-svg" viewBox="0 0 1200 675" preserveAspectRatio="xMidYMid slice" aria-hidden="true"&gt;
+          &lt;defs&gt;
+            &lt;linearGradient id="jjk-hero-bg" x1="0" y1="0" x2="1" y2="1"&gt;
+              &lt;stop offset="0%" stop-color="#19082e"/&gt;
+              &lt;stop offset="52%" stop-color="#2c071b"/&gt;
+              &lt;stop offset="100%" stop-color="#07070d"/&gt;
+            &lt;/linearGradient&gt;
+          &lt;/defs&gt;
+          &lt;rect width="1200" height="675" fill="url(#jjk-hero-bg)"/&gt;
+          &lt;circle cx="600" cy="338" r="240" fill="none" stroke="#a855f7" stroke-width="4" opacity="0.35"/&gt;
+          &lt;circle cx="600" cy="338" r="165" fill="none" stroke="#ff2e55" stroke-width="3" opacity="0.45"/&gt;
+          &lt;text x="80" y="365" font-family="sans-serif" font-size="84" font-weight="800" fill="#ffffff" opacity="0.08" letter-spacing="8"&gt;RYOIKI TENKAI&lt;/text&gt;
+        &lt;/svg&gt;
+        &lt;img
+          src="https://images.unsplash.com/photo-1563863251222-11d3e3bd3b62?fm=jpg&amp;amp;q=80&amp;amp;w=1600&amp;amp;auto=format&amp;amp;fit=crop"
+          alt="Neon-lit Shibuya night street aesthetic representing Jujutsu Kaisen Domain Expansions"
+          loading="eager"
+          fetchpriority="high"
+          data-fallback
+          onerror="this.parentElement.classList.add('img-failed'); this.remove();"
+        &gt;
+        &lt;div class="hero-media-scrim"&gt;&lt;/div&gt;
+        &lt;figcaption class="hero-banner-caption"&gt;
+          &lt;span class="hero-banner-label"&gt;Jujutsu Kaisen &amp;bull; Domain Expansion Guide (Anime + Manga Concepts)&lt;/span&gt;
+          &lt;span class="tag tag-purple"&gt;Power System&lt;/span&gt;
+        &lt;/figcaption&gt;
+      &lt;/figure&gt;
+
+&lt;div class="callout callout-purple"&gt;
+          &lt;strong&gt;Spoiler Note:&lt;/strong&gt; Is guide mein anime Seasons 1&amp;ndash;3 (Shibuya &amp;amp; Culling Game) ke domains ke saath kuch manga-era domain names (jaise Yuta, Yorozu, Yuji) briefly listed hain. Major plot endings ko spoiler-light rakha gaya hai.
+        &lt;/div&gt;
+
+        &lt;h2 id="basics"&gt;1. Domain Expansion Kya Hota Hai? (3 Simple Rules)&lt;/h2&gt;
+        &lt;p&gt;Simple Hinglish mein samjho toh &lt;strong&gt;Domain Expansion (Ryoiki Tenkai)&lt;/strong&gt; ek sorcerer ya curse ka ultimate trump card hota hai. Jab user hand sign banata hai aur apna domain kholta hai, toh teen cheezein hoti hain:&lt;/p&gt;
+        &lt;ul&gt;
+          &lt;li&gt;&lt;strong&gt;Environment Control &amp;amp; Buff:&lt;/strong&gt; User apna mental world ("Innate Domain") real space mein construct karta hai aur stats (~120% feel) boost ho jaate hain.&lt;/li&gt;
+          &lt;li&gt;&lt;strong&gt;Guaranteed Sure-Hit Effect:&lt;/strong&gt; Domain ke andar user ki Cursed Technique opponent ko &lt;em&gt;miss nahi kar sakti&lt;/em&gt; — attack seedha hit hota hai (agar opponent ke paas counter na ho).&lt;/li&gt;
+          &lt;li&gt;&lt;strong&gt;Open vs Closed Barrier:&lt;/strong&gt; Zyadatar domains ek closed dome/shell mein hote hain. Sirf divine-level masters (&lt;strong&gt;Sukuna&lt;/strong&gt; aur &lt;strong&gt;Kenjaku&lt;/strong&gt;) bina shell ke &lt;em&gt;Open Barrier&lt;/em&gt; domain paint kar sakte hain — jiske badle unhe massive range milta hai.&lt;/li&gt;
+        &lt;/ul&gt;
+
+        &lt;h2 id="summary-table"&gt;2. Quick Summary Table: All Major JJK Domains&lt;/h2&gt;
+        &lt;p&gt;Sabhi iconic Domain Expansions, unke users, barrier type, aur core effect ka quick cheat-sheet:&lt;/p&gt;
+
+        &lt;div class="summary-table-wrap"&gt;
+          &lt;table class="summary-table"&gt;
+            &lt;thead&gt;
+              &lt;tr&gt;
+                &lt;th&gt;Domain Name&lt;/th&gt;
+                &lt;th&gt;User&lt;/th&gt;
+                &lt;th&gt;Type&lt;/th&gt;
+                &lt;th&gt;Core Effect&lt;/th&gt;
+              &lt;/tr&gt;
+            &lt;/thead&gt;
+            &lt;tbody&gt;
+              &lt;tr&gt;
+                &lt;td&gt;&lt;strong&gt;Unlimited Void&lt;/strong&gt;&lt;/td&gt;
+                &lt;td&gt;Satoru Gojo&lt;/td&gt;
+                &lt;td&gt;&lt;span class="status-canon"&gt;Closed &amp;bull; Lethal&lt;/span&gt;&lt;/td&gt;
+                &lt;td&gt;Target ke dimag mein infinite information flood karke completely paralyze karta hai.&lt;/td&gt;
+              &lt;/tr&gt;
+              &lt;tr&gt;
+                &lt;td&gt;&lt;strong&gt;Malevolent Shrine&lt;/strong&gt;&lt;/td&gt;
+                &lt;td&gt;Ryomen Sukuna&lt;/td&gt;
+                &lt;td&gt;&lt;span class="status-canon"&gt;Open &amp;bull; Lethal&lt;/span&gt;&lt;/td&gt;
+                &lt;td&gt;Massive radius mein har cheez (living &amp;amp; non-living) ko Cleave aur Dismantle se slash karta hai.&lt;/td&gt;
+              &lt;/tr&gt;
+              &lt;tr&gt;
+                &lt;td&gt;&lt;strong&gt;Womb Profusion&lt;/strong&gt;&lt;/td&gt;
+                &lt;td&gt;Kenjaku&lt;/td&gt;
+                &lt;td&gt;&lt;span class="status-canon"&gt;Open &amp;bull; Lethal&lt;/span&gt;&lt;/td&gt;
+                &lt;td&gt;Elite barrier mastery wala rare open-barrier domain.&lt;/td&gt;
+              &lt;/tr&gt;
+              &lt;tr&gt;
+                &lt;td&gt;&lt;strong&gt;Authentic Mutual Love&lt;/strong&gt;&lt;/td&gt;
+                &lt;td&gt;Yuta Okkotsu&lt;/td&gt;
+                &lt;td&gt;&lt;span class="status-canon"&gt;Closed &amp;bull; Lethal&lt;/span&gt;&lt;/td&gt;
+                &lt;td&gt;Copied techniques katanas ke through channel karta hai plus selective sure-hit control.&lt;/td&gt;
+              &lt;/tr&gt;
+              &lt;tr&gt;
+                &lt;td&gt;&lt;strong&gt;Idle Death Gamble&lt;/strong&gt;&lt;/td&gt;
+                &lt;td&gt;Kinji Hakari&lt;/td&gt;
+                &lt;td&gt;&lt;span class="status-optional"&gt;Closed &amp;bull; Non-Lethal&lt;/span&gt;&lt;/td&gt;
+                &lt;td&gt;Pachinko game domain — jackpot lagne par 4 min 11 sec tak near-immortal infinite CE regen!&lt;/td&gt;
+              &lt;/tr&gt;
+              &lt;tr&gt;
+                &lt;td&gt;&lt;strong&gt;Deadly Sentencing&lt;/strong&gt;&lt;/td&gt;
+                &lt;td&gt;Hiromi Higuruma&lt;/td&gt;
+                &lt;td&gt;&lt;span class="status-optional"&gt;Closed &amp;bull; Non-Lethal&lt;/span&gt;&lt;/td&gt;
+                &lt;td&gt;Courtroom domain jahan Judgeman crime judge karta hai (Confiscation / Executioner's Sword).&lt;/td&gt;
+              &lt;/tr&gt;
+              &lt;tr&gt;
+                &lt;td&gt;&lt;strong&gt;Self-Embodiment of Perfection&lt;/strong&gt;&lt;/td&gt;
+                &lt;td&gt;Mahito&lt;/td&gt;
+                &lt;td&gt;&lt;span class="status-canon"&gt;Closed &amp;bull; Lethal&lt;/span&gt;&lt;/td&gt;
+                &lt;td&gt;Haath lagaye bina enemy ki soul par direct Idle Transfiguration sure-hit.&lt;/td&gt;
+              &lt;/tr&gt;
+              &lt;tr&gt;
+                &lt;td&gt;&lt;strong&gt;Chimera Shadow Garden&lt;/strong&gt;&lt;/td&gt;
+                &lt;td&gt;Megumi Fushiguro&lt;/td&gt;
+                &lt;td&gt;&lt;span class="status-optional"&gt;Incomplete&lt;/span&gt;&lt;/td&gt;
+                &lt;td&gt;Area ko dark shadows mein duba kar unlimited shadow clones &amp;amp; shikigami summon karta hai.&lt;/td&gt;
+              &lt;/tr&gt;
+              &lt;tr&gt;
+                &lt;td&gt;&lt;strong&gt;Coffin of the Iron Mountain&lt;/strong&gt;&lt;/td&gt;
+                &lt;td&gt;Jogo&lt;/td&gt;
+                &lt;td&gt;&lt;span class="status-canon"&gt;Closed &amp;bull; Lethal&lt;/span&gt;&lt;/td&gt;
+                &lt;td&gt;Volcanic interior jo average sorcerers ko garmi se hi jala sakta hai.&lt;/td&gt;
+              &lt;/tr&gt;
+              &lt;tr&gt;
+                &lt;td&gt;&lt;strong&gt;Horizon of the Captivating Skandha&lt;/strong&gt;&lt;/td&gt;
+                &lt;td&gt;Dagon&lt;/td&gt;
+                &lt;td&gt;&lt;span class="status-canon"&gt;Closed &amp;bull; Lethal&lt;/span&gt;&lt;/td&gt;
+                &lt;td&gt;Island beach trap jahan endless Death Swarm shikigami attack karte hain.&lt;/td&gt;
+              &lt;/tr&gt;
+              &lt;tr&gt;
+                &lt;td&gt;&lt;strong&gt;Time Cell Moon Palace&lt;/strong&gt;&lt;/td&gt;
+                &lt;td&gt;Naoya Zenin&lt;/td&gt;
+                &lt;td&gt;&lt;span class="status-canon"&gt;Closed &amp;bull; Lethal&lt;/span&gt;&lt;/td&gt;
+                &lt;td&gt;Projection Sorcery ko individual body cells level par enforce karta hai.&lt;/td&gt;
+              &lt;/tr&gt;
+              &lt;tr&gt;
+                &lt;td&gt;&lt;strong&gt;Threefold Affliction&lt;/strong&gt;&lt;/td&gt;
+                &lt;td&gt;Yorozu&lt;/td&gt;
+                &lt;td&gt;&lt;span class="status-canon"&gt;Closed &amp;bull; Lethal&lt;/span&gt;&lt;/td&gt;
+                &lt;td&gt;Liquid metal constructs (Perfect Sphere) ke saath guaranteed fatal sure-hit.&lt;/td&gt;
+              &lt;/tr&gt;
+            &lt;/tbody&gt;
+          &lt;/table&gt;
+        &lt;/div&gt;
+
+        &lt;!-- Auto-Media (b): Responsive 16:9 Official Crunchyroll Trailer Embed --&gt;
+        &lt;section class="video-section" id="official-trailer" aria-label="Official Jujutsu Kaisen Culling Game Trailer"&gt;
+          &lt;h2&gt;3. Official Trailer: JUJUTSU KAISEN The Culling Game&lt;/h2&gt;
+          &lt;p&gt;Shibuya ke baad Culling Game arc mein naye aur wild rule-based Domain Expansions (jaise Hakari aur Higuruma) action mein aate hain. Official Crunchyroll trailer dekho:&lt;/p&gt;
+          &lt;div class="video-embed"&gt;
+            &lt;iframe
+              src="https://www.youtube.com/embed/MPfZhgLiK6w"
+              title="JUJUTSU KAISEN The Culling Game | Official Trailer (Crunchyroll)"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerpolicy="strict-origin-when-cross-origin"
+              allowfullscreen
+              loading="lazy"&gt;
+            &lt;/iframe&gt;
+          &lt;/div&gt;
+          &lt;p class="video-caption"&gt;Source: Official Crunchyroll YouTube Channel &amp;bull; JUJUTSU KAISEN The Culling Game Trailer&lt;/p&gt;
+        &lt;/section&gt;
+
+        &lt;!-- AdSense Slot 2 --&gt;
+        &lt;div class="ad-slot ad-slot-rect" role="region" aria-label="Advertisement placeholder"&gt;
+          &lt;span class="ad-slot-label"&gt;Advertisement&lt;/span&gt;
+          &lt;span class="ad-slot-note"&gt;AdSense In-Article Responsive Ad Slot&lt;/span&gt;
+        &lt;/div&gt;
+
+        &lt;h2 id="top-domains"&gt;4. Top Domain Expansions Detailed Breakdown&lt;/h2&gt;
+        &lt;ol class="order-list"&gt;
+          &lt;li class="order-step"&gt;
+            &lt;span class="order-num"&gt;01&lt;/span&gt;
+            &lt;div&gt;
+              &lt;h3&gt;Satoru Gojo &amp;mdash; Unlimited Void (Muryokusho)&lt;/h3&gt;
+              &lt;p&gt;Gojo ka domain instant GG hai. Yeh target ko infinitely dense perception/information deta hai — victim sab kuch feel aur dekh pata hai par apna body hilane ya sochne ke liye koi action finish nahi kar pata. 0.2 second ka exposure bhi months ka coma de sakta hai.&lt;/p&gt;
+            &lt;/div&gt;
+          &lt;/li&gt;
+          &lt;li class="order-step"&gt;
+            &lt;span class="order-num"&gt;02&lt;/span&gt;
+            &lt;div&gt;
+              &lt;h3&gt;Ryomen Sukuna &amp;mdash; Malevolent Shrine (Fukuma Mizushi)&lt;/h3&gt;
+              &lt;p&gt;King of Curses apna domain closed wall ke bina kholta hai — like painting a masterpiece in thin air! Up to 200-meter radius mein nonstop Cleave &amp;amp; Dismantle attacks. Sabse dangerous baat: yeh enemy ke closed domain ko &lt;em&gt;bahar se&lt;/em&gt; tod sakta hai.&lt;/p&gt;
+            &lt;/div&gt;
+          &lt;/li&gt;
+          &lt;li class="order-step"&gt;
+            &lt;span class="order-num"&gt;03&lt;/span&gt;
+            &lt;div&gt;
+              &lt;h3&gt;Kinji Hakari &amp;mdash; Idle Death Gamble&lt;/h3&gt;
+              &lt;p&gt;Old-school lethal domains se bilkul alag! Isme violence allowed nahi hota jab tak rules explain hote hain, isliye domain activation speed insane fast hoti hai. Hakari pachinko jackpot hit kare toh 4 minutes 11 seconds tak continuous Reverse Cursed Technique se practically immortal ban jata hai.&lt;/p&gt;
+            &lt;/div&gt;
+          &lt;/li&gt;
+          &lt;li class="order-step"&gt;
+            &lt;span class="order-num"&gt;04&lt;/span&gt;
+            &lt;div&gt;
+              &lt;h3&gt;Hiromi Higuruma &amp;mdash; Deadly Sentencing&lt;/h3&gt;
+              &lt;p&gt;Courtroom trial theme — violence band! Judgeman defendant ko past crimes ke liye guilty prove kare toh uski Cursed Technique confiscate ho sakti hai, aur worst cases mein Death Penalty + Executioner's Sword milta hai jo ek touch mein target ko finish kar sakta hai.&lt;/p&gt;
+            &lt;/div&gt;
+          &lt;/li&gt;
+          &lt;li class="order-step"&gt;
+            &lt;span class="order-num"&gt;05&lt;/span&gt;
+            &lt;div&gt;
+              &lt;h3&gt;Yuta Okkotsu &amp;mdash; Authentic Mutual Love&lt;/h3&gt;
+              &lt;p&gt;Special Grade Yuta apni Copy technique ko swords ke field mein manifest karta hai. Har katana mein ek copied CT stored hoti hai, aur Yuta precisely choose kar sakta hai ki sure-hit sirf enemy par lage (allies ko safe chhod kar) — elite barrier control!&lt;/p&gt;
+            &lt;/div&gt;
+          &lt;/li&gt;
+        &lt;/ol&gt;
+
+        &lt;p&gt;&lt;strong&gt;Honorable Mention &amp;mdash; Yuji Itadori:&lt;/strong&gt; Manga ke endgame arc mein Yuji bhi apna khud ka unnamed Domain Expansion manifest karta hai jo uske hometown ki nostalgic memories ko recreate karta hai — ek fitting emotional contrast Sukuna ke Malevolent Shrine se.&lt;/p&gt;
+
+        &lt;h2 id="counters"&gt;5. Domain Expansion Ka Counter Kaise Karte Hain?&lt;/h2&gt;
+        &lt;p&gt;Agar kisi sorcerer ke paas apna stronger domain nahi hai, toh fight turant khatam hone se bachane ke 4 main tareeke hain:&lt;/p&gt;
+        &lt;ul&gt;
+          &lt;li&gt;&lt;strong&gt;Domain Clash:&lt;/strong&gt; Apna khud ka Domain Expansion kholkar tug-of-war karna — zyada refined domain jeet jata hai.&lt;/li&gt;
+          &lt;li&gt;&lt;strong&gt;Simple Domain (New Shadow Style):&lt;/strong&gt; Pairon ke aas-paas ek mini barrier bana kar enemy ke sure-hit rule ko temporarily block karna.&lt;/li&gt;
+          &lt;li&gt;&lt;strong&gt;Hollow Wicker Basket:&lt;/strong&gt; Ancient era ka anti-domain defense jo sure-hit nullify karta hai (par hands occupied rehte hain).&lt;/li&gt;
+          &lt;li&gt;&lt;strong&gt;Falling Blossom Emotion:&lt;/strong&gt; Big Three clans ki secret technique jo auto-attack sure-hit ko cursed energy burst se counter karti hai.&lt;/li&gt;
+        &lt;/ul&gt;
+
+        &lt;!-- Affiliate Merch Box --&gt;
+        &lt;section class="merch-box" id="merch-box" aria-label="Recommended Jujutsu Kaisen merchandise"&gt;
+          &lt;div class="merch-header"&gt;
+            &lt;div&gt;
+              &lt;span class="tag tag-gold"&gt;Merch Picks&lt;/span&gt;
+              &lt;h3&gt;Best Jujutsu Kaisen Merch in India&lt;/h3&gt;
+            &lt;/div&gt;
+            &lt;span class="merch-disclosure"&gt;Affiliate Links &amp;bull; rel="nofollow sponsored"&lt;/span&gt;
+          &lt;/div&gt;
+          &lt;div class="merch-grid"&gt;
+            &lt;div class="merch-item"&gt;
+              &lt;a href="https://www.amazon.in/s?k=jujutsu+kaisen+gojo+oversized+tshirt" class="merch-thumb" target="_blank" rel="nofollow sponsored noopener" data-merch-item="jjk-gojo-tshirt" data-store="amazon" aria-label="View Jujutsu Kaisen Gojo Oversized T-Shirt on Amazon India"&gt;
+                &lt;img src="https://zoravarsingh31-sys.github.io/animekatha/assets/merch/jjk-tshirt.svg" alt="Dark oversized anime t-shirt with neon purple cursed energy seal graphic" loading="lazy"&gt;
+                &lt;span class="merch-type-badge"&gt;T-Shirt&lt;/span&gt;
+              &lt;/a&gt;
+              &lt;h4&gt;Gojo / Domain Seal Oversized T-Shirt&lt;/h4&gt;
+              &lt;p&gt;Neon violet-crimson graphic print cotton tee — college wear aur anime binge nights ke liye fan favorite pick.&lt;/p&gt;
+              &lt;span class="merch-price"&gt;Est. &amp;#8377;499 &amp;ndash; &amp;#8377;999&lt;/span&gt;
+              &lt;div class="merch-actions"&gt;
+                &lt;a href="https://www.amazon.in/s?k=jujutsu+kaisen+gojo+oversized+tshirt" class="btn btn-amazon" target="_blank" rel="nofollow sponsored noopener" data-merch-item="jjk-gojo-tshirt" data-store="amazon"&gt;Amazon IN&lt;/a&gt;
+                &lt;a href="https://www.flipkart.com/search?q=jujutsu+kaisen+tshirt" class="btn btn-flipkart" target="_blank" rel="nofollow sponsored noopener" data-merch-item="jjk-gojo-tshirt" data-store="flipkart"&gt;Flipkart&lt;/a&gt;
+              &lt;/div&gt;
+            &lt;/div&gt;
+            &lt;div class="merch-item"&gt;
+              &lt;a href="https://www.amazon.in/s?k=jujutsu+kaisen+action+figure" class="merch-thumb" target="_blank" rel="nofollow sponsored noopener" data-merch-item="jjk-gojo-figure" data-store="amazon" aria-label="View Gojo &amp; Sukuna Action Figures on Amazon India"&gt;
+                &lt;img src="https://zoravarsingh31-sys.github.io/animekatha/assets/merch/jjk-figure.svg" alt="Stylized silver-haired anime sorcerer collectible action figure with purple energy effect" loading="lazy"&gt;
+                &lt;span class="merch-type-badge"&gt;Figure&lt;/span&gt;
+              &lt;/a&gt;
+              &lt;h4&gt;Sukuna &amp;amp; Gojo Action Figures&lt;/h4&gt;
+              &lt;p&gt;PVC display figurines for desk setups and shelves — Domain Expansion pose editions kaafi popular hain India mein.&lt;/p&gt;
+              &lt;span class="merch-price"&gt;Est. &amp;#8377;499 &amp;ndash; &amp;#8377;1,899&lt;/span&gt;
+              &lt;div class="merch-actions"&gt;
+                &lt;a href="https://www.amazon.in/s?k=jujutsu+kaisen+action+figure" class="btn btn-amazon" target="_blank" rel="nofollow sponsored noopener" data-merch-item="jjk-gojo-figure" data-store="amazon"&gt;Amazon IN&lt;/a&gt;
+                &lt;a href="https://www.flipkart.com/search?q=gojo+action+figure" class="btn btn-flipkart" target="_blank" rel="nofollow sponsored noopener" data-merch-item="jjk-gojo-figure" data-store="flipkart"&gt;Flipkart&lt;/a&gt;
+              &lt;/div&gt;
+            &lt;/div&gt;
+            &lt;div class="merch-item"&gt;
+              &lt;a href="https://www.amazon.in/s?k=jujutsu+kaisen+wall+poster+framed" class="merch-thumb" target="_blank" rel="nofollow sponsored noopener" data-merch-item="jjk-domain-poster" data-store="amazon" aria-label="View Jujutsu Kaisen Framed Wall Poster on Amazon India"&gt;
+                &lt;img src="https://zoravarsingh31-sys.github.io/animekatha/assets/merch/jjk-poster.svg" alt="Matte-black framed crimson Japanese shrine under purple eclipse anime wall poster" loading="lazy"&gt;
+                &lt;span class="merch-type-badge"&gt;Poster&lt;/span&gt;
+              &lt;/a&gt;
+              &lt;h4&gt;Domain Shrine Framed Wall Poster&lt;/h4&gt;
+              &lt;p&gt;Minimalist crimson shrine &amp;amp; eclipse art print — dark room LED desk setup ke saath ultimate vibe deta hai.&lt;/p&gt;
+              &lt;span class="merch-price"&gt;Est. &amp;#8377;199 &amp;ndash; &amp;#8377;699&lt;/span&gt;
+              &lt;div class="merch-actions"&gt;
+                &lt;a href="https://www.amazon.in/s?k=jujutsu+kaisen+wall+poster+framed" class="btn btn-amazon" target="_blank" rel="nofollow sponsored noopener" data-merch-item="jjk-domain-poster" data-store="amazon"&gt;Amazon IN&lt;/a&gt;
+                &lt;a href="https://www.flipkart.com/search?q=jujutsu+kaisen+poster" class="btn btn-flipkart" target="_blank" rel="nofollow sponsored noopener" data-merch-item="jjk-domain-poster" data-store="flipkart"&gt;Flipkart&lt;/a&gt;
+              &lt;/div&gt;
+            &lt;/div&gt;
+          &lt;/div&gt;
+          &lt;p class="merch-disclosure" style="margin: 12px 0 0;"&gt;Disclosure: Yeh affiliate links hain — khareedari par AnimeKatha ko chhota commission milta hai bina aapka price badhaye. Details: &lt;a href="/p/disclaimer.html"&gt;Disclaimer&lt;/a&gt;.&lt;/p&gt;
+        &lt;/section&gt;
+
+        &lt;!-- FAQ Section --&gt;
+        &lt;h2 id="faqs"&gt;6. FAQs &amp;mdash; JJK Domain Expansion Sawaal&lt;/h2&gt;
+        &lt;div class="faq-list"&gt;
+          &lt;details class="faq-item" open&gt;
+            &lt;summary&gt;Jujutsu Kaisen mein Domain Expansion kya hota hai?&lt;/summary&gt;
+            &lt;div class="faq-answer"&gt;
+              &lt;p&gt;Domain Expansion (Ryoiki Tenkai) jujutsu sorcery ki peak ability hai jisme user apne Innate Domain ko cursed energy barrier ke saath manifest karta hai aur apni technique ko &lt;strong&gt;guaranteed sure-hit&lt;/strong&gt; effect deta hai.&lt;/p&gt;
+            &lt;/div&gt;
+          &lt;/details&gt;
+          &lt;details class="faq-item"&gt;
+            &lt;summary&gt;Unlimited Void ya Malevolent Shrine — kaunsa stronger hai?&lt;/summary&gt;
+            &lt;div class="faq-answer"&gt;
+              &lt;p&gt;Effects ke hisaab se &lt;strong&gt;Unlimited Void&lt;/strong&gt; instant-paralyze victory deta hai, jabki &lt;strong&gt;Malevolent Shrine&lt;/strong&gt; ka Open Barrier shell bahar se enemy ke domain ko tod sakta hai. Dono series ke absolute peak Tier-0 domains hain.&lt;/p&gt;
+            &lt;/div&gt;
+          &lt;/details&gt;
+          &lt;details class="faq-item"&gt;
+            &lt;summary&gt;Open Barrier Domain kitne characters ke paas hai?&lt;/summary&gt;
+            &lt;div class="faq-answer"&gt;
+              &lt;p&gt;Primarily do legendary masters is technique ko use karte hain: &lt;strong&gt;Ryomen Sukuna&lt;/strong&gt; (Malevolent Shrine) aur &lt;strong&gt;Kenjaku&lt;/strong&gt; (Womb Profusion).&lt;/p&gt;
+            &lt;/div&gt;
+          &lt;/details&gt;
+          &lt;details class="faq-item"&gt;
+            &lt;summary&gt;Kya Simple Domain se Domain Expansion rok sakte hain?&lt;/summary&gt;
+            &lt;div class="faq-answer"&gt;
+              &lt;p&gt;Permanently nahi, par &lt;strong&gt;Simple Domain&lt;/strong&gt; sure-hit effect ko temporarily neutralize karke aapko escape ya counterattack ka time deta hai.&lt;/p&gt;
+            &lt;/div&gt;
+          &lt;/details&gt;
+          &lt;details class="faq-item"&gt;
+            &lt;summary&gt;India mein Jujutsu Kaisen legally kahan dekhein?&lt;/summary&gt;
+            &lt;div class="faq-answer"&gt;
+              &lt;p&gt;&lt;strong&gt;Crunchyroll India&lt;/strong&gt; par Jujutsu Kaisen Seasons 1, 2, 3 (The Culling Game) aur Jujutsu Kaisen 0 movie officially available hain (audio/dub availability catalog ke hisaab se verify karein).&lt;/p&gt;
+            &lt;/div&gt;
+          &lt;/details&gt;
+        &lt;/div&gt;
+
+        &lt;!-- AdSense Slot 3 --&gt;
+        &lt;div class="ad-slot" role="region" aria-label="Advertisement placeholder"&gt;
+          &lt;span class="ad-slot-label"&gt;Advertisement&lt;/span&gt;
+          &lt;span class="ad-slot-note"&gt;AdSense Post-Content Responsive Ad Slot&lt;/span&gt;
+        &lt;/div&gt;
+
+        &lt;div class="callout"&gt;
+          &lt;strong&gt;Yeh bhi padho:&lt;/strong&gt; Agar aap ek aur masterpiece binge karne wale ho, toh hamara &lt;a href="/search?q=Attack+on+Titan+Watch+Order"&gt;Attack on Titan Complete Watch Order 2026&lt;/a&gt; zaroor dekhein!
+          &lt;br&gt;&lt;br&gt;
+          &lt;a href="/" class="btn btn-primary"&gt;&amp;larr; Back to AnimeKatha Home&lt;/a&gt;
+        &lt;/div&gt;
+      </content>
+    <author>
+      <name>AnimeKatha</name>
+    </author>
+  </entry>
+  <entry>
+    <id>tag:blogger.com,1999:blog-1.page-2001</id>
+    <published>2026-12-31T09:00:00.000+05:30</published>
+    <updated>2026-12-31T09:00:00.000+05:30</updated>
+    <category scheme="http://schemas.google.com/g/2005#kind" term="http://schemas.google.com/blogger/2008/kind#page"/>
+    <title type="text">About</title>
+    <content type="html">&lt;div class="container"&gt;
+        &lt;div class="info-grid"&gt;
+          &lt;div class="info-card"&gt;
+            &lt;h2&gt;Hamara Mission&lt;/h2&gt;
+            &lt;p&gt;Naye aur veteran Indian anime fans ko aksar ek hi sawaal pareshan karta hai: &lt;em&gt;"Is anime ko kis order mein dekhoon? Kaunse OVAs skip kar sakte hain? Kya yeh filler hai?"&lt;/em&gt;&lt;/p&gt;
+            &lt;p&gt;AnimeKatha ka maksad hai har guide ko verified episode numbers, clean summary tables, official trailer embeds, aur spoiler-light Hinglish explanations ke saath deliver karna.&lt;/p&gt;
+          &lt;/div&gt;
+          &lt;div class="info-card"&gt;
+            &lt;h2&gt;Hum Kya Cover Karte Hain&lt;/h2&gt;
+            &lt;ul&gt;
+              &lt;li&gt;&lt;strong&gt;Watch Orders:&lt;/strong&gt; Release order vs chronological order, movies &amp;amp; OADs ke saath.&lt;/li&gt;
+              &lt;li&gt;&lt;strong&gt;Power Guides:&lt;/strong&gt; Complex abilities, transformations, aur lore breakdowns.&lt;/li&gt;
+              &lt;li&gt;&lt;strong&gt;News &amp;amp; Streaming:&lt;/strong&gt; Confirmed season updates aur India mein legal streaming info.&lt;/li&gt;
+              &lt;li&gt;&lt;strong&gt;Merch Picks:&lt;/strong&gt; Amazon India aur Flipkart ke curated anime collectibles.&lt;/li&gt;
+            &lt;/ul&gt;
+          &lt;/div&gt;
+        &lt;/div&gt;
+
+        &lt;div class="info-card"&gt;
+          &lt;h2&gt;Editorial &amp;amp; Legal Streaming Promise&lt;/h2&gt;
+          &lt;p&gt;Anime creators aur studios ki mehnat ka hum poora samman karte hain. AnimeKatha &lt;strong&gt;kabhi bhi&lt;/strong&gt; pirated streaming websites ya torrents ko link ya promote nahi karta. Hum sirf official platforms (jaise Crunchyroll, Netflix, Prime Video, Muse Asia, aur Ani-One) ko reference karte hain.&lt;/p&gt;
+          &lt;p&gt;Sawaal, correction, ya next anime request ke liye hamare &lt;a href="/p/contact.html" style="color:#ff6b86;text-decoration:underline;"&gt;Contact page&lt;/a&gt; par message bhejein.&lt;/p&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;</content>
+    <author>
+      <name>AnimeKatha</name>
+    </author>
+  </entry>
+  <entry>
+    <id>tag:blogger.com,1999:blog-1.page-2002</id>
+    <published>2026-12-31T09:05:00.000+05:30</published>
+    <updated>2026-12-31T09:05:00.000+05:30</updated>
+    <category scheme="http://schemas.google.com/g/2005#kind" term="http://schemas.google.com/blogger/2008/kind#page"/>
+    <title type="text">Contact</title>
+    <content type="html">&lt;div class="container"&gt;
+        &lt;div class="info-grid"&gt;
+          &lt;div class="info-card"&gt;
+            &lt;h2&gt;Send Us a Message&lt;/h2&gt;
+            &lt;form id="contact-form"&gt;
+              &lt;div class="form-group"&gt;
+                &lt;label for="contact-name"&gt;Aapka Naam&lt;/label&gt;
+                &lt;input type="text" id="contact-name" name="name" class="form-control" placeholder="e.g., Rohan Sharma" required&gt;
+              &lt;/div&gt;
+              &lt;div class="form-group"&gt;
+                &lt;label for="contact-email"&gt;Email Address&lt;/label&gt;
+                &lt;input type="email" id="contact-email" name="email" class="form-control" placeholder="you@example.com" required&gt;
+              &lt;/div&gt;
+              &lt;div class="form-group"&gt;
+                &lt;label for="contact-topic"&gt;Subject&lt;/label&gt;
+                &lt;select id="contact-topic" name="topic" class="form-control"&gt;
+                  &lt;option value="guide-request"&gt;Anime Guide / Watch Order Request&lt;/option&gt;
+                  &lt;option value="correction"&gt;Fact Check / Correction&lt;/option&gt;
+                  &lt;option value="merch"&gt;Affiliate / Merch Partnership&lt;/option&gt;
+                  &lt;option value="copyright"&gt;Copyright / Fair-Use Notice&lt;/option&gt;
+                  &lt;option value="other"&gt;General Feedback&lt;/option&gt;
+                &lt;/select&gt;
+              &lt;/div&gt;
+              &lt;div class="form-group"&gt;
+                &lt;label for="contact-message"&gt;Message&lt;/label&gt;
+                &lt;textarea id="contact-message" name="message" class="form-control" placeholder="Kaunse anime ka guide chahiye ya kya feedback hai..." required&gt;&lt;/textarea&gt;
+              &lt;/div&gt;
+              &lt;button type="submit" class="btn btn-primary"&gt;Send Message&lt;/button&gt;
+              &lt;div class="form-status" id="form-status" role="status" aria-live="polite"&gt;&lt;/div&gt;
+            &lt;/form&gt;
+          &lt;/div&gt;
+
+          &lt;div class="info-card"&gt;
+            &lt;h2&gt;Direct Details&lt;/h2&gt;
+            &lt;p&gt;&lt;strong&gt;Editorial Email:&lt;/strong&gt; &lt;code&gt;contact@animekatha.in&lt;/code&gt; &lt;em&gt;(replace with your active inbox after domain setup)&lt;/em&gt;&lt;/p&gt;
+            &lt;p&gt;&lt;strong&gt;Response Time:&lt;/strong&gt; Normally 24&amp;ndash;48 ghante ke andar.&lt;/p&gt;
+            &lt;p&gt;&lt;strong&gt;Publishing Focus:&lt;/strong&gt; Watch orders, filler lists, power scaling explanations, India OTT streaming updates, aur curated merch recommendations.&lt;/p&gt;
+            &lt;div class="callout callout-purple"&gt;
+              &lt;strong&gt;Static Site Setup Tip:&lt;/strong&gt; Netlify par deploy karte waqt form tag mein &lt;code&gt;data-netlify="true"&lt;/code&gt; add kar dein, ya Formspree endpoint connect kar dein taaki submissions direct email par aayein.
+            &lt;/div&gt;
+          &lt;/div&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;</content>
+    <author>
+      <name>AnimeKatha</name>
+    </author>
+  </entry>
+  <entry>
+    <id>tag:blogger.com,1999:blog-1.page-2003</id>
+    <published>2026-12-31T09:10:00.000+05:30</published>
+    <updated>2026-12-31T09:10:00.000+05:30</updated>
+    <category scheme="http://schemas.google.com/g/2005#kind" term="http://schemas.google.com/blogger/2008/kind#page"/>
+    <title type="text">Privacy Policy</title>
+    <content type="html">&lt;div class="container"&gt;
+        &lt;div class="info-card"&gt;
+          &lt;h2&gt;1. Information We Collect&lt;/h2&gt;
+          &lt;p&gt;AnimeKatha ek static content blog hai. Jab aap hamari website visit karte hain, hum automatic login ya payment details collect nahi karte. Agar aap contact form ke through message bhejte hain, toh aapka naam, email address, aur message sirf aapki query ka jawab dene ke liye use hota hai.&lt;/p&gt;
+        &lt;/div&gt;
+
+        &lt;div class="info-card"&gt;
+          &lt;h2&gt;2. Cookies &amp;amp; Web Storage&lt;/h2&gt;
+          &lt;p&gt;Hum browser &lt;code&gt;localStorage&lt;/code&gt; aur essential cookies ka istemaal karte hain taaki aapki cookie consent preference save rahe aur website smoothly load ho. Aap apni browser settings mein kisi bhi samay cookies disable ya clear kar sakte hain.&lt;/p&gt;
+        &lt;/div&gt;
+
+        &lt;div class="info-card"&gt;
+          &lt;h2&gt;3. Google AdSense &amp;amp; Third-Party Advertising&lt;/h2&gt;
+          &lt;p&gt;AnimeKatha future mein content free rakhne ke liye &lt;strong&gt;Google AdSense&lt;/strong&gt; aur third-party advertising partners ka upyog kar sakta hai:&lt;/p&gt;
+          &lt;ul&gt;
+            &lt;li&gt;Google jaise third-party vendors cookies (including the &lt;strong&gt;DoubleClick DART cookie&lt;/strong&gt;) use karte hain taaki users ko unki pehli visits ke basis par relevant ads dikhaye ja sakein.&lt;/li&gt;
+            &lt;li&gt;Users personalized advertising se opt out kar sakte hain by visiting &lt;a href="https://adssettings.google.com/" target="_blank" rel="noopener noreferrer" style="color:#ff6b86;text-decoration:underline;"&gt;Google Ads Settings&lt;/a&gt;.&lt;/li&gt;
+            &lt;li&gt;Third-party ad servers ya ad networks ke apni alag privacy policies hoti hain. AnimeKatha un cookies par direct control nahi rakhta.&lt;/li&gt;
+          &lt;/ul&gt;
+        &lt;/div&gt;
+
+        &lt;div class="info-card"&gt;
+          &lt;h2&gt;4. Embedded Media &amp;amp; External Links&lt;/h2&gt;
+          &lt;p&gt;Hamare guides mein official &lt;strong&gt;YouTube trailers&lt;/strong&gt; (&lt;code&gt;&amp;lt;iframe&amp;gt;&lt;/code&gt; embeds) aur external links (Crunchyroll, Amazon India, Flipkart, etc.) shaamil ho sakte hain. Jab aap in embeds ko play karte hain ya external links par click karte hain, toh un platforms ki apni privacy policies apply hoti hain.&lt;/p&gt;
+        &lt;/div&gt;
+
+        &lt;div class="info-card"&gt;
+          &lt;h2&gt;5. Children's Privacy&lt;/h2&gt;
+          &lt;p&gt;AnimeKatha jaan-bujh kar 13 saal se chhote bachon se koi personal identifiable information collect nahi karta. Agar aapko lagta hai ki aisi koi jaankari submit hui hai, toh turant hume contact karein.&lt;/p&gt;
+        &lt;/div&gt;
+
+        &lt;div class="info-card"&gt;
+          &lt;h2&gt;6. Your Rights &amp;amp; Contact&lt;/h2&gt;
+          &lt;p&gt;Apne data se juda koi bhi sawaal ya removal request bhejne ke liye hamare &lt;a href="/p/contact.html" style="color:#ff6b86;text-decoration:underline;"&gt;Contact page&lt;/a&gt; par sampark karein. Yeh policy samay-samay par update ho sakti hai aur latest date hamesha is page ke top par dikhai jayegi.&lt;/p&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;</content>
+    <author>
+      <name>AnimeKatha</name>
+    </author>
+  </entry>
+  <entry>
+    <id>tag:blogger.com,1999:blog-1.page-2004</id>
+    <published>2026-12-31T09:15:00.000+05:30</published>
+    <updated>2026-12-31T09:15:00.000+05:30</updated>
+    <category scheme="http://schemas.google.com/g/2005#kind" term="http://schemas.google.com/blogger/2008/kind#page"/>
+    <title type="text">Disclaimer</title>
+    <content type="html">&lt;div class="container"&gt;
+        &lt;div class="info-card"&gt;
+          &lt;h2&gt;1. Anime Fair-Use &amp;amp; Copyright Notice&lt;/h2&gt;
+          &lt;p&gt;AnimeKatha par mention kiye gaye sabhi anime titles, character names, story arcs, manga series, aur embedded official trailers apne respective creators, studios, publishers, aur copyright holders ki property hain (jaise Hajime Isayama, Kodansha, MAPPA, WIT Studio, Pony Canyon, Crunchyroll, aadi).&lt;/p&gt;
+          &lt;p&gt;Hamare articles, watch orders, aur reviews sirf &lt;strong&gt;educational, informational, commentary, aur fan-guide purposes&lt;/strong&gt; ke liye published hain under Fair Use / Fair Dealing principles. Hum copyrighted episodes host nahi karte aur na hi kisi piracy website ko link karte hain. Agar kisi rights holder ko koi removal request bhejni ho, toh kripya &lt;a href="/p/contact.html" style="color:#ff6b86;text-decoration:underline;"&gt;Contact page&lt;/a&gt; ke through inform karein.&lt;/p&gt;
+        &lt;/div&gt;
+
+        &lt;div class="info-card"&gt;
+          &lt;h2&gt;2. Affiliate Disclosure (Amazon India &amp;amp; Flipkart)&lt;/h2&gt;
+          &lt;p&gt;AnimeKatha &lt;strong&gt;Amazon Associates Program (Amazon.in)&lt;/strong&gt; aur &lt;strong&gt;Flipkart Affiliate Program&lt;/strong&gt; jaise affiliate networks mein participate kar sakta hai.&lt;/p&gt;
+          &lt;ul&gt;
+            &lt;li&gt;Website ke "Merch Picks" aur article affiliate boxes mein diye gaye links &lt;code&gt;rel="nofollow sponsored"&lt;/code&gt; tag ke saath marked hote hain.&lt;/li&gt;
+            &lt;li&gt;Agar aap in links se koi product khareedte hain, toh AnimeKatha ko ek chhota commission mil sakta hai — &lt;strong&gt;bina aapki keemat badhaye&lt;/strong&gt;.&lt;/li&gt;
+            &lt;li&gt;Prices, availability, aur stock estimates sirf reference ke liye hain aur Amazon/Flipkart par real-time badal sakte hain.&lt;/li&gt;
+          &lt;/ul&gt;
+        &lt;/div&gt;
+
+        &lt;div class="info-card"&gt;
+          &lt;h2&gt;3. Information Accuracy &amp;amp; Streaming Availability&lt;/h2&gt;
+          &lt;p&gt;Hum har guide ke episode counts, watch order, aur India OTT streaming details ko verified sources se cross-check karte hain. Lekin licensing agreements badalte rehte hain — isliye final streaming availability aur release dates hamesha official platform (Crunchyroll, Netflix, Prime Video, etc.) par confirm karein.&lt;/p&gt;
+        &lt;/div&gt;
+
+        &lt;div class="info-card"&gt;
+          &lt;h2&gt;4. Media Attribution&lt;/h2&gt;
+          &lt;p&gt;Hero banners ke liye hum copyright-free aesthetic photography (e.g., Unsplash free photos) aur custom inline SVG artwork use karte hain. Trailer embeds directly official YouTube channels se serve hote hain.&lt;/p&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;</content>
+    <author>
+      <name>AnimeKatha</name>
+    </author>
+  </entry>
+</feed>
